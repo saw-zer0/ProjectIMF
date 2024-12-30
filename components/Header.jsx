@@ -1,21 +1,86 @@
+'use client'
+
+import { useState } from 'react'
 import Link from 'next/link'
 import { Button } from "@/components/ui/button"
+import { Menu } from 'lucide-react'
+import {
+  Drawer,
+  DrawerClose,
+  DrawerContent,
+  DrawerDescription,
+  DrawerFooter,
+  DrawerHeader,
+  DrawerTitle,
+  DrawerTrigger,
+} from "@/components/ui/drawer"
 
 export default function Header() {
+  const [isOpen, setIsOpen] = useState(false)
+
+  const menuItems = [
+    { href: "#", label: "Home" },
+    { href: "#", label: "About" },
+    { href: "#", label: "Products" },
+    { href: "#", label: "Testimonials" },
+  ]
+
   return (
-    <header className="bg-[#fff6f6] py-4 px-6 flex justify-between items-center">
-      <div className="text-2xl font-bold text-[#f875aa]">BabyNurture</div>
-      <nav className="flex-grow">
-        <ul className="flex justify-center space-x-6">
-          <li><Link href="#" className="text-[#f875aa] hover:text-[#e6648e]">Home</Link></li>
-          <li><Link href="#" className="text-[#f875aa] hover:text-[#e6648e]">About</Link></li>
-          <li><Link href="#" className="text-[#f875aa] hover:text-[#e6648e]">Products</Link></li>
-          <li><Link href="#" className="text-[#f875aa] hover:text-[#e6648e]">Testimonials</Link></li>
-        </ul>
-      </nav>
-      <Button className="bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]">
-        Contact
-      </Button>
+    <header className="bg-[#fff6f6] py-4 px-6">
+      <div className="container mx-auto flex justify-between items-center">
+        <div className="text-xl sm:text-2xl font-bold text-[#f875aa]">BabyNurture</div>
+        <nav className="hidden md:block">
+          <ul className="flex justify-center space-x-6">
+            {menuItems.map((item, index) => (
+              <li key={index}>
+                <Link href={item.href} className="text-[#f875aa] hover:text-[#e6648e]">
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <Button className="hidden md:block bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]">
+          Contact
+        </Button>
+        <Drawer open={isOpen} onOpenChange={setIsOpen}>
+          <DrawerTrigger asChild>
+            <Button variant="outline" size="icon" className="md:hidden">
+              <Menu className="h-6 w-6 text-[#f875aa]" />
+              <span className="sr-only">Toggle menu</span>
+            </Button>
+          </DrawerTrigger>
+          <DrawerContent>
+            <DrawerHeader>
+              <DrawerTitle>Menu</DrawerTitle>
+              <DrawerDescription>Navigate our baby formula website</DrawerDescription>
+            </DrawerHeader>
+            <nav className="px-4">
+              <ul className="space-y-4">
+                {menuItems.map((item, index) => (
+                  <li key={index}>
+                    <Link
+                      href={item.href}
+                      className="text-[#f875aa] hover:text-[#e6648e] text-lg"
+                      onClick={() => setIsOpen(false)}
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <DrawerFooter>
+              <Button className="w-full bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]">
+                Contact
+              </Button>
+              <DrawerClose asChild>
+                <Button variant="outline">Close</Button>
+              </DrawerClose>
+            </DrawerFooter>
+          </DrawerContent>
+        </Drawer>
+      </div>
     </header>
   )
 }
