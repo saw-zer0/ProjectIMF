@@ -28,7 +28,7 @@ export default function Header() {
   return (
     <header className="bg-[#fff6f6] py-4 px-6">
       <div className="container mx-auto flex justify-between items-center">
-        <div className="text-xl sm:text-2xl font-bold text-[#f875aa]">BabyNurture</div>
+        <div className="text-xl sm:text-2xl font-bold text-[#f875aa]">PROJECT IMF</div>
         <nav className="hidden md:block">
           <ul className="flex justify-center space-x-6">
             {menuItems.map((item, index) => (
