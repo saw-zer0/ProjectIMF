@@ -19,16 +19,16 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false)
 
   const menuItems = [
-    { href: "#", label: "Home" },
-    { href: "#", label: "About" },
-    { href: "#", label: "Products" },
+    { href: "/", label: "Home" },
+    { href: "/about", label: "About" },
+    { href: "/products", label: "Products" },
     { href: "#", label: "Testimonials" },
   ]
 
   return (
     <header className="bg-[#fff6f6] py-4 px-6">
       <div className="container mx-auto flex justify-between items-center">
-        <div className="text-xl sm:text-2xl font-bold text-[#f875aa]">BabyNurture</div>
+        <div className="text-xl sm:text-2xl font-bold text-[#f875aa]">Project IMF</div>
         <nav className="hidden md:block">
           <ul className="flex justify-center space-x-6">
             {menuItems.map((item, index) => (
@@ -40,9 +40,10 @@ export default function Header() {
             ))}
           </ul>
         </nav>
-        <Button className="hidden md:block bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]">
-          Contact
-        </Button>
+
+        <Link href={"/contact"} className="hidden rounded-lg md:block p-3  bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]">
+          Get In Touch
+        </Link>
         <Drawer open={isOpen} onOpenChange={setIsOpen}>
           <DrawerTrigger asChild>
             <Button variant="outline" size="icon" className="md:hidden">

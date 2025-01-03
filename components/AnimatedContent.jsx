@@ -8,6 +8,7 @@ gsap.registerPlugin(ScrollTrigger)
 
 export default function AnimatedContent({ children }) {
   useGSAP(() => {
+    // Existing animations
     gsap.from('.hero', {
       opacity: 0,
       y: 50,
@@ -54,6 +55,38 @@ export default function AnimatedContent({ children }) {
       duration: 0.8,
       scrollTrigger: {
         trigger: '.cta',
+        start: 'top 80%'
+      }
+    })
+
+    // New animations for the About page
+    gsap.from('.our-story', {
+      opacity: 0,
+      x: -50,
+      duration: 1,
+      scrollTrigger: {
+        trigger: '.our-story',
+        start: 'top 80%'
+      }
+    })
+
+    gsap.from('.value-item', {
+      opacity: 0,
+      y: 50,
+      duration: 0.8,
+      stagger: 0.2,
+      scrollTrigger: {
+        trigger: '.our-values',
+        start: 'top 80%'
+      }
+    })
+
+    gsap.from('.our-commitment', {
+      opacity: 0,
+      scale: 0.9,
+      duration: 1,
+      scrollTrigger: {
+        trigger: '.our-commitment',
         start: 'top 80%'
       }
     })
