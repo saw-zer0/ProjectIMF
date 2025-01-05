@@ -1,0 +1,184 @@
+"use client"
+
+import React, { useEffect, useRef, useState } from 'react'
+import { gsap } from 'gsap'
+
+const products = [
+  {
+    id: 1,
+    name: "IOF Premium 3",
+    image: "/placeholder.svg?height=400&width=300",
+    color: "#E91E63"
+  },
+  {
+    id: 2,
+    name: "IOF Premium 2",
+    image: "/placeholder.svg?height=400&width=300",
+    color: "#4CAF50"
+  },
+  {
+    id: 3,
+    name: "IOF Premium 1",
+    image: "/placeholder.svg?height=400&width=300",
+    color: "#00BCD4"
+  },
+  {
+    id: 4,
+    name: "IOF Premium LF",
+    image: "/placeholder.svg?height=400&width=300",
+    color: "#FF9800"
+  },
+  {
+    id: 5,
+    name: "IOF Premium LBW",
+    image: "/placeholder.svg?height=400&width=300",
+    color: "#2196F3"
+  },
+  {
+    id: 6,
+    name: "IOF Premium LF",
+    image: "/placeholder.svg?height=400&width=300",
+    color: "#FF9800"
+  },
+  {
+    id: 7,
+    name: "IOF Premium LBW",
+    image: "/placeholder.svg?height=400&width=300",
+    color: "#2196F3"
+  }
+]
+
+export default function ProductCarousel() {
+  const containerRef = useRef(null)
+  const [activeIndex, setActiveIndex] = useState(3) // Start with middle item
+
+  useEffect(() => {
+    const container = containerRef.current
+    const items = container.querySelectorAll('.carousel-item')
+    
+    function positionItems() {
+      const spacing = 200 // Horizontal spacing between items
+      const centerX = window.innerWidth / 1.5
+      
+      items.forEach((item, index) => {
+        // Calculate position relative to active item
+        let position = index - activeIndex
+        
+        // Calculate x position with equal spacing
+        const x = position * spacing
+        
+        // Calculate z position for arc effect
+        const z = Math.abs(position) * -200
+        
+        // Calculate rotation for arc effect
+        const rotation = position * 12
+        
+        gsap.to(item, {
+          x: x,
+          z: z,
+          rotationY: rotation,
+          scale: index === activeIndex ? 1.2 : 0.8,
+          opacity: index === activeIndex ? 1 : 0.7,
+          duration: 0.8,
+          ease: "power2.out",
+          zIndex: 100 - Math.abs(position)
+        })
+      })
+    }
+
+    positionItems()
+
+    // Auto-rotate every 3 seconds
+    const interval = setInterval(() => {
+      setActiveIndex((prev) => (prev + 1) % products.length)
+    }, 3000)
+
+    // Cleanup
+    return () => clearInterval(interval)
+  }, [activeIndex])
+
+  const handleClick = (index) => {
+    setActiveIndex(index)
+  }
+
+  const handleNext = () => {
+    setActiveIndex((prev) => (prev + 1) % products.length)
+  }
+
+  const handlePrev = () => {
+    setActiveIndex((prev) => (prev - 1 + products.length) % products.length)
+  }
+
+  return (
+    <div className="relative min-h-screen w-full overflow-hidden bg-gray-100 perspective-1000">
+      <div className="absolute inset-0 bg-gradient-to-b from-white to-gray-100" />
+      
+      {/* Navigation Buttons */}
+      <button
+        onClick={handlePrev}
+        className="absolute left-4 top-1/2 z-20 -translate-y-1/2 rounded-full bg-white p-4 shadow-lg hover:bg-gray-100"
+        aria-label="Previous product"
+      >
+        ←
+      </button>
+      <button
+        onClick={handleNext}
+        className="absolute right-4 top-1/2 z-20 -translate-y-1/2 rounded-full bg-white p-4 shadow-lg hover:bg-gray-100"
+        aria-label="Next product"
+      >
+        →
+      </button>
+
+      {/* Carousel Container */}
+      <div 
+        ref={containerRef}
+        className="relative h-screen w-full preserve-3d"
+        style={{ perspective: "1000px" }}
+      >
+        {products.map((product, index) => (
+          <div
+            key={product.id}
+            className={`carousel-item absolute left-1/3 top-1/4 h-[350px] w-[250px] -translate-x-1/2 -translate-y-1/2 cursor-pointer transition-shadow duration-300 hover:shadow-2xl`}
+            onClick={() => handleClick(index)}
+            style={{ transform: `translateZ(0px)` }}
+          >
+            <div 
+              className="relative h-full w-full rounded-lg shadow-xl"
+              style={{
+                background: `linear-gradient(45deg, ${product.color}88, ${product.color}44)`,
+                border: `2px solid ${product.color}`
+              }}
+            >
+              <div className="absolute inset-0 flex flex-col items-center justify-center p-6">
+                <div className="mb-4 text-3xl font-bold text-white">
+                  {product.name}
+                </div>
+                <div 
+                  className="h-48 w-48 rounded-full bg-white/30 backdrop-blur-sm"
+                  style={{
+                    boxShadow: `0 0 20px ${product.color}44`
+                  }}
+                />
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {/* Indicators */}
+      <div className="absolute bottom-8 left-1/2 z-20 flex -translate-x-1/2 gap-2">
+        {products.map((_, index) => (
+          <button
+            key={index}
+            className={`h-3 w-3 rounded-full transition-all ${
+              index === activeIndex ? 'bg-blue-600 w-6' : 'bg-gray-400'
+            }`}
+            onClick={() => handleClick(index)}
+            aria-label={`Go to product ${index + 1}`}
+          />
+        ))}
+      </div>
+    </div>
+  )
+}
+

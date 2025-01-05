@@ -38,6 +38,23 @@ export default function AnimatedContent({ children }) {
       }
     })
 
+    gsap.from('.y-floaters', {
+      y: '20px',
+      duration: 2,
+      repeat: -1,
+      yoyo: true,
+      ease: 'power1.inOut'
+    })
+
+    gsap.from('.diag-floaters', {
+      y: '20px',
+      x: '10px',
+      duration: 2,
+      repeat: -1,
+      yoyo: true,
+      ease: 'sine.inOut'
+    })
+
     gsap.from('.testimonial-card', {
       opacity: 0,
       y: 50,

@@ -7,6 +7,7 @@ import ProductCard from '@/components/ProductCard'
 import TestimonialCard from '@/components/TestimonialCard'
 import AnimatedContent from '@/components/AnimatedContent'
 import SquigglyBackground from '@/components/SquigglyBackground'
+import ProductCarousel from '@/components/ProductCarousel'
 
 export default function Home() {
   return (
@@ -53,19 +54,13 @@ export default function Home() {
 
           <section className="products py-12">
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-8">Our Products</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-              {[
-                { name: "Stage 1 Formula", age: "0-6 months" },
-                { name: "Stage 2 Formula", age: "6-12 months" },
-                { name: "Stage 3 Formula", age: "1-3 years" }
-              ].map((product, index) => (
-                <ProductCard key={index} product={product} />
-              ))}
-            </div>
+            <ProductCarousel />
+            <Button variant="outline" className="block m-auto bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]" >
+              View More ...</Button>
           </section>
 
           <section className="testimonials py-12 bg-[#aedefc] rounded-lg mb-12">
-            <h2 className="text-2xl sm:text-3xl font-bold text-center text-white mb-8">What Parents Say</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-center text-white mb-8">See What Others Say</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
                 { name: "Sarah M.", quote: "This formula has been a lifesaver for us. Our little one loves it!" },
