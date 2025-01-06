@@ -12,7 +12,7 @@ export default function AboutPage() {
 
       <AnimatedContent>
         <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <section className="hero mb-16">
+          <section className="banner mb-16">
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#f875aa] mb-6 text-center">About BabyNurture</h1>
             <p className="text-lg sm:text-xl text-gray-600 mb-8 text-center max-w-3xl mx-auto">
               At BabyNurture, we're dedicated to providing the best nutrition for your little ones. Our journey began with a simple mission: to create baby formula that's as close to nature as possible.

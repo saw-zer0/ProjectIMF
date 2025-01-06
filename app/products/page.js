@@ -29,7 +29,7 @@ export default function ProductPage() {
       <Header />
       <AnimatedContent>
       <main className="container mx-auto px-4 py-8 relative z-10">
-        <section ref={heroRef} className="hero text-center mb-16">
+        <section ref={heroRef} className="banner text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-[#f875aa] mb-4">Our Products</h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
             Discover our range of carefully crafted formulas, designed to support your baby's growth and development at every stage.

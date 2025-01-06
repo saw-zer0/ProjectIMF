@@ -16,6 +16,13 @@ export default function AnimatedContent({ children }) {
       ease: 'power3.out'
     })
 
+    gsap.from('.banner', {
+      opacity: 0,
+      y: 50,
+      duration: 1,
+      ease: 'power3.out'
+    })
+
     gsap.from('.feature-item', {
       opacity: 0,
       y: 50,
@@ -107,6 +114,15 @@ export default function AnimatedContent({ children }) {
         start: 'top 80%'
       }
     })
+
+    gsap.from('.product', {
+      duration: 1,
+      scrollTrigger: {
+        trigger: '.our-team',
+        start: 'top 80%'
+      }
+    })
+
   })
 
   return children

@@ -17,30 +17,21 @@ export default function Home() {
 
       <AnimatedContent>
         <main className="container mx-auto">
-          <section className="hero py-12 md:py-24">
-            {/* <div className="md:w-1/2 mb-8 md:mb-0">
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#f875aa] mb-4">Nurturing Your Baby with Love</h1>
-              <p className="text-lg sm:text-xl text-gray-600 mb-6">Our gentle formula is designed to support your baby's growth and development with carefully selected ingredients.</p>
+          <section className="hero py-12 ">
+            <Image
+              src="/milk_splash_bottom.png"
+              alt="Happy baby with our formula"
+              width={600}
+              height={400}
+              className="milk-splash-bottom"
+            /> 
+            <div className="md:w-2/3 text-center mb-8 md:mb-0">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4"><span className=' rounded-xl p-2 bg-[#e6648e] text-[#aedefc]'>Nurturing</span> Your Baby {"\n\n"}with Love</h1>
               <Button className="w-full sm:w-auto bg-[#f875aa] hover:bg-[#e6648e] text-white">Shop Now</Button>
-            </div> */}
+            </div>
             <div className="product ">
               <div className='tin-can'>
                 </div>
-              {/* <Image
-                src="/tin_can.png"
-                alt="Happy baby with our formula"
-                width={400}
-                height={400}
-                className=" tin-can"
-              />
-
-              <Image
-                src="/imf_wrapper.png"
-                alt="Happy baby with our formula"
-                width={400}
-                height={400}
-                className="absolute "
-              /> */}
             </div>
           </section>
 
