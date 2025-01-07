@@ -1,29 +1,57 @@
-import Image from 'next/image'
+import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
+import ProductDetailsDrawer from '@/components/ProductDetailsDrawer'
 
-export default function HorizontalProductCard({ product, imageOnRight }) {
+import Image from 'next/image'
+import {useState} from 'react'
+
+const textShadowStyle = { textShadow: '0 1px 2px rgba(0, 0, 0, 0.4)' };
+
+export default function ProductCard({ product }) {
+    const [isDrawerOpen, setIsDrawerOpen] = useState(false)
   return (
-    <div className="bg-white rounded-lg shadow-lg overflow-hidden mb-8">
-      <div className={`flex flex-col ${imageOnRight ? 'md:flex-row-reverse' : 'md:flex-row'}`}>
-        <div className="md:w-1/2">
-          <Image 
-            src={product.image}
-            alt={product.name}
-            width={500}
-            height={500}
-            className="w-full h-full object-cover"
-          />
-        </div>
-        <div className="md:w-1/2 p-6 flex flex-col justify-center">
-          <h2 className="text-2xl font-bold text-[#f875aa] mb-2">{product.name}</h2>
-          <p className="text-gray-600 mb-2">For babies aged {product.age}</p>
-          <p className="text-xl font-bold text-[#f875aa] mb-4">{product.price}</p>
-          <p className="text-gray-700 mb-4">{product.description}</p>
-          <Button className="bg-[#aedefc] hover:bg-[#9cc7e5] text-[#f875aa] w-full md:w-auto">
-            Add to Cart
-          </Button>
+    <>
+    <Card className="overflow-hidden group transition-all duration-300 hover:shadow-lg" style={textShadowStyle}>
+      <div className="relative h-full">
+        {/* Gradient background */}
+        {/* <div className="absolute inset-0 bg-gradient-to-br from-[#60a5fa] to-[#f875aa]">
+          <div className="absolute inset-0 bg-white/10 "></div>
+        </div> */}
+        
+        {/* Content overlay */}
+        <div className="relative z-10 h-full flex flex-col lg:flex-row">
+          {/* Image placeholder (can be replaced with an actual image if needed) */}
+          <div className="w-full h-64 lg:h-auto">
+            <Image
+              src={product.image}
+              alt="Happy baby with our formula"
+              width={300}
+              height={300}
+            /> 
+          </div>
+          
+          {/* Text content */}
+          <div className="w-full md:w-1/3 p-2 flex flex-col justify-end">
+            <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-l from-black/60 via-black/10 to-transparent " />
+            <div className="relative z-20 text-white">
+              <h2 className="text-2xl font-bold mb-2">{product.name}</h2>
+              <p className="text-sm mb-4">{product.description}</p>
+              <div className="flex justify-between items-center">
+                <Button variant="secondary" className="lg: hidden bg-white text-xs text-slate-700 hover:bg-gray-200">
+                  Learn More
+                </Button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </Card>
+          <ProductDetailsDrawer 
+            product={product} 
+            isOpen={isDrawerOpen} 
+            onClose={() => setIsDrawerOpen(false)} 
+          />
+          </>
   )
 }
+

@@ -72,9 +72,10 @@ export default function Header() {
               </ul>
             </nav>
             <DrawerFooter>
-              <Button className="w-full bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]">
-                Contact
-              </Button>
+
+              <Link href={"/contact"} className="rounded-lg p-3  bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]">
+                Get In Touch
+              </Link>
               <DrawerClose asChild>
                 <Button variant="outline">Close</Button>
               </DrawerClose>

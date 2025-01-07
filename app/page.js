@@ -1,8 +1,7 @@
 import Image from 'next/image'
 import { Button } from "@/components/ui/button"
 import { Heart, Star, Shield, Truck } from 'lucide-react'
-import Header from '@/components/Header'
-import Footer from '@/components/Footer'
+
 import ProductCard from '@/components/ProductCard'
 import TestimonialCard from '@/components/TestimonialCard'
 import AnimatedContent from '@/components/AnimatedContent'
@@ -13,7 +12,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-[#fff6f6]">
       <SquigglyBackground />
-      <Header />
+
 
       <AnimatedContent>
         <main className="container mx-auto">
@@ -81,7 +80,6 @@ export default function Home() {
         </main>
       </AnimatedContent>
 
-      <Footer />
     </div>
   )
 }

@@ -7,45 +7,45 @@ const products = [
   {
     id: 1,
     name: "IOF Premium 3",
-    image: "/placeholder.svg?height=400&width=300",
+    image: "/IMF_1.png",
     color: "#E91E63"
   },
   {
     id: 2,
     name: "IOF Premium 2",
-    image: "/placeholder.svg?height=400&width=300",
+    image: "/IMF_2.png",
     color: "#4CAF50"
   },
   {
     id: 3,
     name: "IOF Premium 1",
-    image: "/placeholder.svg?height=400&width=300",
+    image: "/IMF_3.png",
     color: "#00BCD4"
   },
   {
     id: 4,
     name: "IOF Premium LF",
-    image: "/placeholder.svg?height=400&width=300",
+    image: "/IMF_4.png",
     color: "#FF9800"
   },
   {
     id: 5,
     name: "IOF Premium LBW",
-    image: "/placeholder.svg?height=400&width=300",
+    image: "/IMF_5.png",
     color: "#2196F3"
   },
   {
     id: 6,
     name: "IOF Premium LF",
-    image: "/placeholder.svg?height=400&width=300",
+    image: "/IMF_6.png",
     color: "#FF9800"
   },
-  {
-    id: 7,
-    name: "IOF Premium LBW",
-    image: "/placeholder.svg?height=400&width=300",
-    color: "#2196F3"
-  }
+  // {
+  //   id: 7,
+  //   name: "IOF Premium LBW",
+  //   image: "/tin_can.png",
+  //   color: "#2196F3"
+  // }
 ]
 
 export default function ProductCarousel() {
@@ -57,7 +57,7 @@ export default function ProductCarousel() {
     const items = container.querySelectorAll('.carousel-item')
     
     function positionItems() {
-      const spacing = 200 // Horizontal spacing between items
+      const spacing = window.innerWidth < 768 ? 100 : 200 // Adjust spacing for smaller screens
       const centerX = window.innerWidth / 1.5
       
       items.forEach((item, index) => {
@@ -110,7 +110,7 @@ export default function ProductCarousel() {
   }
 
   return (
-    <div className="relative min-h-screen w-full overflow-hidden bg-gray-100 perspective-1000">
+    <div className="relative min-h-fit w-full overflow-hidden bg-gray-100 perspective-1000">
       <div className="absolute inset-0 bg-gradient-to-b from-white to-gray-100" />
       
       {/* Navigation Buttons */}
@@ -132,13 +132,13 @@ export default function ProductCarousel() {
       {/* Carousel Container */}
       <div 
         ref={containerRef}
-        className="relative h-screen w-full preserve-3d"
+        className="relative h-[65vh] w-full preserve-3d"
         style={{ perspective: "1000px" }}
       >
         {products.map((product, index) => (
           <div
             key={product.id}
-            className={`carousel-item absolute left-1/3 top-1/4 h-[350px] w-[250px] -translate-x-1/2 -translate-y-1/2 cursor-pointer transition-shadow duration-300 hover:shadow-2xl`}
+            className={`carousel-item absolute left-1/3 md:left-1/2 top-1/4 h-[220px] w-[150px] md:h-[300px] md:w-[220px] lg:h-[350px] lg:w-[250px] -translate-x-1/2 -translate-y-1/2 cursor-pointer transition-shadow duration-300 hover:shadow-2xl`}
             onClick={() => handleClick(index)}
             style={{ transform: `translateZ(0px)` }}
           >
@@ -149,16 +149,22 @@ export default function ProductCarousel() {
                 border: `2px solid ${product.color}`
               }}
             >
-              <div className="absolute inset-0 flex flex-col items-center justify-center p-6">
-                <div className="mb-4 text-3xl font-bold text-white">
+              <div className="absolute inset-0 flex flex-col items-center justify-center p-2 md:p-4">
+                <div className="mb-4 text-lg md:text-3xl font-bold text-white">
                   {product.name}
                 </div>
                 <div 
-                  className="h-48 w-48 rounded-full bg-white/30 backdrop-blur-sm"
+                  className="h-72 w-full rounded-lg bg-white/30 backdrop-blur-sm overflow-hidden p-4"
                   style={{
                     boxShadow: `0 0 20px ${product.color}44`
                   }}
-                />
+                >
+                  <img 
+                    src={product.image}
+                    alt={product.name}
+                    className="h-full w-full object-contain"
+                  />
+                  </div>
               </div>
             </div>
           </div>

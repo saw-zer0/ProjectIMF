@@ -4,8 +4,7 @@ import { useEffect, useRef } from 'react'
 import Image from 'next/image'
 
 import { Button } from "@/components/ui/button"
-import Header from '@/components/Header'
-import Footer from '@/components/Footer'
+
 import ProductCard from '@/components/ProductCard'
 import FloatingImage from '@/components/FloatingImage'
 import AnimatedContent from '@/components/AnimatedContent'
@@ -26,9 +25,8 @@ export default function ProductPage() {
 
   return (
     <div className="min-h-screen bg-[#fff6f6] relative overflow-hidden">
-      <Header />
       <AnimatedContent>
-      <main className="container mx-auto px-4 py-8 relative z-10">
+      <main className="container mx-auto md:px-4 py-8 relative z-10">
         <section ref={heroRef} className="banner text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-[#f875aa] mb-4">Our Products</h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
@@ -46,7 +44,6 @@ export default function ProductPage() {
       <FloatingImage src="/placeholder.svg?height=50&width=50" alt="Rattle" className="top-1/3 right-10" />
       <FloatingImage src="/placeholder.svg?height=50&width=50" alt="Pacifier" className="bottom-1/4 left-20" /> */}
       </AnimatedContent>
-      <Footer />
     </div>
   )
 }

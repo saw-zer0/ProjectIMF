@@ -3,6 +3,7 @@
 import React, { useState, useRef, useLayoutEffect } from 'react';
 import { gsap } from 'gsap'
 import HorizontalProductCard from '@/components/HorizontalProductCard'
+import ProductCard from './ProductCard';
 
 
 const tabs = [
@@ -13,9 +14,9 @@ const tabs = [
 ]
 
 const products = [
-    { name: "Stage 1 Formula", age: "0-6 months", price: "$24.99", image: "/placeholder.svg?height=300&width=300" },
-    { name: "Stage 2 Formula", age: "6-12 months", price: "$26.99", image: "/placeholder.svg?height=300&width=300" },
-    { name: "Stage 3 Formula", age: "1-3 years", price: "$28.99", image: "/placeholder.svg?height=300&width=300" },
+    { name: "IMF 1 200g", image: "/IMF_2.jpg" },
+    { name: "IMF 1 400g", image: "/IMF_2.jpg" },
+    { name: "IMF 2", image: "/IMF_2.jpg" },
   ]
 
 export default function TabbedInterface({children}) {
@@ -46,7 +47,7 @@ export default function TabbedInterface({children}) {
   }, [activeTab])
 
   return (
-    (<div className=" bg-white rounded-lg shadow-lg overflow-hidden max-w-full">
+    (<div className=" bg-white rounded-lg shadow-lg overflow-hidden max-w-full my-12">
       <div className="m-auto max-w-2xl relative">
         <div
           ref={boxRef}
@@ -66,7 +67,7 @@ export default function TabbedInterface({children}) {
           ))}
         </div>
       </div>
-      <div id="tab-content" className="border-2 p-4 sm:p-6">
+      <div id="tab-content" className="border-2 p-4 sm:p-4">
         {tabs.map((tab) => (
           <div
             key={tab.id}
