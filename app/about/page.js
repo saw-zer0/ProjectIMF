@@ -3,12 +3,13 @@ import { Button } from "@/components/ui/button"
 import Header from '@/components/Header'
 import AnimatedContent from '@/components/AnimatedContent'
 import SquigglyBackground from '@/components/SquigglyBackground'
+import HorizontalSlider from '@/components/HorizontalSlider'
+import Link from 'next/link'
 
 export default function AboutPage() {
   return (
     <div className="min-h-screen bg-[#fff6f6]">
       <SquigglyBackground />
-      <Header />
 
       <AnimatedContent>
         <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -32,7 +33,7 @@ export default function AboutPage() {
               </div>
               <div className="md:w-1/2">
                 <Image
-                  src="/placeholder.svg?height=300&width=400"
+                  src="/baby_crawl.jpg"
                   alt="BabyNurture founders"
                   width={400}
                   height={300}
@@ -62,39 +63,38 @@ export default function AboutPage() {
           </section>
 
           <section className="our-commitment bg-[#aedefc] rounded-lg p-8 mb-16">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4 text-center">Our Commitment</h2>
-            <p className="text-white text-center mb-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-stone-700 mb-4 text-center">Our Commitment</h2>
+            <p className="text-white text-center mb-6 text-stone-700">
               We're committed to supporting your baby's health and happiness. That's why we:
             </p>
-            <ul className="list-disc list-inside text-white mb-6 max-w-2xl mx-auto">
+            <ul className="list-disc list-inside text-stone-700 mb-6 max-w-2xl mx-auto">
               <li>Use organic ingredients whenever possible</li>
               <li>Avoid artificial additives and preservatives</li>
               <li>Tailor our formulas to different stages of development</li>
               <li>Continuously research and improve our products</li>
               <li>Provide educational resources for parents</li>
             </ul>
-            <div className="text-center">
-              <Button className="bg-white text-[#f875aa] hover:bg-[#ffdfdf]">Learn More About Our Process</Button>
-            </div>
+
           </section>
+
+              <section>
+                <HorizontalSlider/>
+              </section>
 
           <section className="cta text-center">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#f875aa] mb-4">Join the BabyNurture Family</h2>
             <p className="text-lg sm:text-xl text-gray-600 mb-6">
               Experience the difference of thoughtfully crafted baby formula. Your little one deserves the best start in life.
             </p>
+              <Link href="/products">
             <Button className="bg-[#f875aa] hover:bg-[#e6648e] text-white text-lg px-8 py-3">
               Shop Our Products
             </Button>
+              </Link>
           </section>
         </main>
       </AnimatedContent>
 
-      <footer className="bg-[#aedefc] py-6 mt-12">
-        <div className="container mx-auto px-4 text-center text-white">
-          <p className="text-sm sm:text-base">&copy; 2023 BabyNurture. All rights reserved.</p>
-        </div>
-      </footer>
     </div>
   )
 }

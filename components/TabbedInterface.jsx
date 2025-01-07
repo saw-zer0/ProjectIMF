@@ -7,17 +7,24 @@ import ProductCard from './ProductCard';
 
 
 const tabs = [
-  { id: 'tab1', label: '0-12', content: 'This is the content for Tab 1.' },
-  { id: 'tab2', label: '12-24', content: 'Here is the content for Tab 2.' },
-  { id: 'tab3', label: 'Child', content: 'And this is what you see in Tab 3.' },
-  { id: 'tab4', label: 'Maternal', content: 'And this is what you see in Tab 3.' },
+  { id: 'tab1', label: '0-12', content: [
+    { name: "IMF 1 200g", image: "/IMF_5.png",  },
+    { name: "IMF 1 400g", image: "/IMF_3.png" },
+    { name: "IMF 2", image: "/IMF_6.png" },
+  ] },
+  { id: 'tab2', label: '12-24', content: [
+    { name: "IMF 1 200g", image: "/IMF_1.png",  },
+    { name: "IMF 1 400g", image: "/IMF_2.png" },
+    { name: "IMF 2", image: "/IMF_4.png" },
+  ] },
+  { id: 'tab3', label: 'Child', content: [
+    { name: "IMF Junior", image: "/tin_can.png",  },
+   
+  ] },
+  { id: 'tab4', label: 'Maternal', content: [
+    { name: "IMF MOM", image: "/tin_can.png",  }
+  ]},
 ]
-
-const products = [
-    { name: "IMF 1 200g", image: "/IMF_2.jpg" },
-    { name: "IMF 1 400g", image: "/IMF_2.jpg" },
-    { name: "IMF 2", image: "/IMF_2.jpg" },
-  ]
 
 export default function TabbedInterface({children}) {
   const [activeTab, setActiveTab] = useState(tabs[0].id)
@@ -47,7 +54,7 @@ export default function TabbedInterface({children}) {
   }, [activeTab])
 
   return (
-    (<div className=" bg-white rounded-lg shadow-lg overflow-hidden max-w-full my-12">
+    (<div className=" bg-white rounded-lg shadow-lg overflow-hidden pt-4 max-w-full my-12">
       <div className="m-auto max-w-2xl relative">
         <div
           ref={boxRef}
@@ -75,7 +82,7 @@ export default function TabbedInterface({children}) {
               activeTab === tab.id ? 'opacity-100' : 'opacity-0 absolute'
             }`}>
                     <section ref={productsRef} className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 mb-16">
-                      {products.map((product, index) => (
+                      {tab.content.map((product, index) => (
                         <HorizontalProductCard key={index} product={product} />
                       ))}
                     </section>

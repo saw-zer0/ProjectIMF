@@ -7,6 +7,7 @@ import TestimonialCard from '@/components/TestimonialCard'
 import AnimatedContent from '@/components/AnimatedContent'
 import SquigglyBackground from '@/components/SquigglyBackground'
 import ProductCarousel from '@/components/ProductCarousel'
+import Link from 'next/link'
 
 export default function Home() {
   return (
@@ -15,7 +16,7 @@ export default function Home() {
 
 
       <AnimatedContent>
-        <main className="container mx-auto">
+        <main className="mx-auto">
           <section className="hero py-12 ">
             <Image
               src="/milk_splash_bottom.png"
@@ -24,9 +25,13 @@ export default function Home() {
               height={400}
               className="milk-splash-bottom"
             /> 
-            <div className="md:w-2/3 text-center mb-8 md:mb-0">
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4"><span className=' rounded-xl p-2 bg-[#e6648e] text-[#aedefc]'>Nurturing</span> Your Baby {"\n\n"}with Love</h1>
-              <Button className="w-full sm:w-auto bg-[#f875aa] hover:bg-[#e6648e] text-white">Shop Now</Button>
+            <div className="md:w-2/3 text-left mb-8 md:mb-0 ps-8 md:ps-12">
+              <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4"><span className=' rounded-xl p-2 bg-[#f875aa] text-[#aedefc]'>Nurturing</span> Your Baby </h1>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4">with Love</h1>
+            <Link href="/products">
+              
+              <Button className="bg-[#f875aa] hover:bg-[#e6648e] text-white">Shop Now</Button>
+              </Link>
             </div>
             <div className="product ">
               <div className='tin-can'>
@@ -34,7 +39,7 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="features py-12 bg-[#ffdfdf] rounded-lg shadow-lg mb-12">
+          <section className="px-24 features py-12 bg-[#ffdfdf] rounded-lg shadow-lg mb-12">
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-8">Why Choose Our Formula?</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
@@ -55,11 +60,13 @@ export default function Home() {
           <section className="products py-12">
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-8">Our Products</h2>
             <ProductCarousel />
+            <Link href="/products">
             <Button variant="outline" className="block m-auto bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]" >
               View More ...</Button>
+            </Link>
           </section>
 
-          <section className="testimonials py-12 bg-[#aedefc] rounded-lg mb-12">
+          <section className=" testimonials px-12 md:px-24 py-12 bg-[#aedefc] rounded-lg mb-12">
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-white mb-8">See What Others Say</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
@@ -75,7 +82,9 @@ export default function Home() {
           <section className="cta py-12 text-center">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#f875aa] mb-4">Ready to give our formula a try?</h2>
             <p className="text-lg sm:text-xl text-gray-600 mb-6">Start your baby's journey with our gentle, nurturing formula.</p>
-            <Button className="w-full sm:w-auto bg-[#f875aa] hover:bg-[#e6648e] text-white text-lg px-8 py-3">Shop Now</Button>
+            <Link href="/products">
+            <Button className="w-auto bg-[#f875aa] hover:bg-[#e6648e] text-white text-lg px-8 py-3">Shop Now</Button>
+            </Link>
           </section>
         </main>
       </AnimatedContent>

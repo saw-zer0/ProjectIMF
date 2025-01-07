@@ -8,37 +8,37 @@ const products = [
     id: 1,
     name: "IOF Premium 3",
     image: "/IMF_1.png",
-    color: "#E91E63"
+    color: "#007bb6"
   },
   {
     id: 2,
     name: "IOF Premium 2",
     image: "/IMF_2.png",
-    color: "#4CAF50"
+    color: "#c930b4"
   },
   {
     id: 3,
     name: "IOF Premium 1",
     image: "/IMF_3.png",
-    color: "#00BCD4"
+    color: "#139190"
   },
   {
     id: 4,
     name: "IOF Premium LF",
     image: "/IMF_4.png",
-    color: "#FF9800"
+    color: "#eb8e4b"
   },
   {
     id: 5,
     name: "IOF Premium LBW",
     image: "/IMF_5.png",
-    color: "#2196F3"
+    color: "#31d9d9"
   },
   {
     id: 6,
     name: "IOF Premium LF",
     image: "/IMF_6.png",
-    color: "#FF9800"
+    color: "#4b8c48"
   },
   // {
   //   id: 7,
@@ -110,7 +110,7 @@ export default function ProductCarousel() {
   }
 
   return (
-    <div className="relative min-h-fit w-full overflow-hidden bg-gray-100 perspective-1000">
+    <div className="container relative min-h-fit w-full overflow-hidden bg-gray-100 perspective-1000">
       <div className="absolute inset-0 bg-gradient-to-b from-white to-gray-100" />
       
       {/* Navigation Buttons */}
@@ -145,8 +145,8 @@ export default function ProductCarousel() {
             <div 
               className="relative h-full w-full rounded-lg shadow-xl"
               style={{
-                background: `linear-gradient(45deg, ${product.color}88, ${product.color}44)`,
-                border: `2px solid ${product.color}`
+                background: `linear-gradient(45deg, ${product.color}, ${product.color}88)`,
+                border: `2px solid ${product.color}`,
               }}
             >
               <div className="absolute inset-0 flex flex-col items-center justify-center p-2 md:p-4">

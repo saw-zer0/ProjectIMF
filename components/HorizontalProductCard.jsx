@@ -21,7 +21,7 @@ export default function ProductCard({ product }) {
         {/* Content overlay */}
         <div className="relative z-10 h-full flex flex-col lg:flex-row">
           {/* Image placeholder (can be replaced with an actual image if needed) */}
-          <div className="w-full h-64 lg:h-auto">
+          <div className="w-1/2 md:w-2/3 lg:w-1/2 m-auto py-4 h-64 lg:h-auto">
             <Image
               src={product.image}
               alt="Happy baby with our formula"
@@ -31,13 +31,16 @@ export default function ProductCard({ product }) {
           </div>
           
           {/* Text content */}
-          <div className="w-full md:w-1/3 p-2 flex flex-col justify-end">
+          <div className="w-full md:w-1/3 p-2 flex flex-col justify-end items-end">
             <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-l from-black/60 via-black/10 to-transparent " />
             <div className="relative z-20 text-white">
               <h2 className="text-2xl font-bold mb-2">{product.name}</h2>
               <p className="text-sm mb-4">{product.description}</p>
               <div className="flex justify-between items-center">
-                <Button variant="secondary" className="lg: hidden bg-white text-xs text-slate-700 hover:bg-gray-200">
+                <Button 
+                  onClick={() => setIsDrawerOpen(true)}    
+                  variant="secondary"
+                  className="bg-white text-xs text-slate-700 hover:bg-gray-200">
                   Learn More
                 </Button>
               </div>

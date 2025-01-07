@@ -21,8 +21,7 @@ export default function Header() {
   const menuItems = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
-    { href: "/products", label: "Products" },
-    { href: "#", label: "Testimonials" },
+    { href: "/products", label: "Products" }
   ]
 
   return (
