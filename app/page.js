@@ -17,7 +17,7 @@ export default function Home() {
 
       <AnimatedContent>
         <main className="mx-auto">
-          <section className="hero py-12 ">
+          <section className="hero py-12  md:px-12 flex justify-center relative">
             <Image
               src="/milk_splash_bottom.png"
               alt="Happy baby with our formula"
@@ -25,7 +25,7 @@ export default function Home() {
               height={400}
               className="milk-splash-bottom"
             /> 
-            <div className="md:w-2/3 text-left mb-8 md:mb-0 ps-8 md:ps-12">
+            <div className=" container md:w-2/3 text-left mb-8 md:mb-0 ps-8 md:ps-12">
               <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4"><span className=' rounded-xl p-2 bg-[#f875aa] text-[#aedefc]'>Nurturing</span> Your Baby </h1>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4">with Love</h1>
             <Link href="/products">
@@ -39,19 +39,20 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="px-24 features py-12 bg-[#ffdfdf] rounded-lg shadow-lg mb-12">
+          <section className="md:px-24 features py-12 bg-[#ffdfdf] rounded-lg shadow-lg ">
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-8">Why Choose Our Formula?</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className=" grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
-                { icon: Heart, title: "Made with Love", description: "Crafted with care for your baby's needs" },
-                { icon: Star, title: "Premium Quality", description: "Using only the finest ingredients" },
-                { icon: Shield, title: "Safe & Trusted", description: "Rigorously tested for your peace of mind" },
-                { icon: Truck, title: "Fast Delivery", description: "Right to your doorstep when you need it" }
+                { icon: Heart, title: "Made with Love", description: "Crafted with care for your baby's needs", color: "#16C47F"},
+                { icon: Star, title: "Premium Quality", description: "Using only the finest ingredients", color: "#4CC9FE" },
+                { icon: Shield, title: "Safe & Trusted", description: "Rigorously tested for your peace of mind", color: "#8B5DFF" },
+                { icon: Truck, title: "Fast Delivery", description: "Right to your doorstep when you need it", color: "#fa4c6e" }
               ].map((feature, index) => (
-                <div key={index} className="feature-item flex flex-col items-center text-center">
-                  <feature.icon className="w-12 h-12 text-[#aedefc] mb-4" />
+                <div key={index} className={`mx-auto max-w-52 feature-item flex flex-col items-center text-center p-4 rounded-xl shadow-lg text-gray-700`}
+                style={{ background: `linear-gradient(45deg, ${feature.color}, ${feature.color}44)` }}>
+                  <feature.icon className={`w-12 h-12  mb-4`} />
                   <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
-                  <p className="text-sm sm:text-base text-gray-600">{feature.description}</p>
+                  <p className="text-sm sm:text-base text-gray-800">{feature.description}</p>
                 </div>
               ))}
             </div>
@@ -61,7 +62,7 @@ export default function Home() {
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-8">Our Products</h2>
             <ProductCarousel />
             <Link href="/products">
-            <Button variant="outline" className="block m-auto bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]" >
+            <Button variant="outline" className="block mx-auto mt-24 bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]" >
               View More ...</Button>
             </Link>
           </section>

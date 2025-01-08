@@ -6,43 +6,43 @@ import { gsap } from 'gsap'
 const products = [
   {
     id: 1,
-    name: "IOF Premium 3",
+    name: "IMF Premium 3",
     image: "/IMF_1.png",
     color: "#007bb6"
   },
   {
     id: 2,
-    name: "IOF Premium 2",
+    name: "IMF Premium 2",
     image: "/IMF_2.png",
     color: "#c930b4"
   },
   {
     id: 3,
-    name: "IOF Premium 1",
+    name: "IMF Premium 1",
     image: "/IMF_3.png",
     color: "#139190"
   },
   {
     id: 4,
-    name: "IOF Premium LF",
+    name: "IMF Premium LF",
     image: "/IMF_4.png",
     color: "#eb8e4b"
   },
   {
     id: 5,
-    name: "IOF Premium LBW",
+    name: "IMF Premium LBW",
     image: "/IMF_5.png",
     color: "#31d9d9"
   },
   {
     id: 6,
-    name: "IOF Premium LF",
+    name: "IMF Premium LF",
     image: "/IMF_6.png",
     color: "#4b8c48"
   },
   // {
   //   id: 7,
-  //   name: "IOF Premium LBW",
+  //   name: "IMF Premium LBW",
   //   image: "/tin_can.png",
   //   color: "#2196F3"
   // }
@@ -110,8 +110,8 @@ export default function ProductCarousel() {
   }
 
   return (
-    <div className="container relative min-h-fit w-full overflow-hidden bg-gray-100 perspective-1000">
-      <div className="absolute inset-0 bg-gradient-to-b from-white to-gray-100" />
+    <div className="container mx-auto py-8 relative min-h-fit w-full   perspective-1000">
+      <div className="absolute " />
       
       {/* Navigation Buttons */}
       <button
@@ -172,12 +172,12 @@ export default function ProductCarousel() {
       </div>
 
       {/* Indicators */}
-      <div className="absolute bottom-8 left-1/2 z-20 flex -translate-x-1/2 gap-2">
+      <div className="absolute -bottom-4 left-1/2  z-20 flex -translate-x-1/2 gap-2 ">
         {products.map((_, index) => (
           <button
             key={index}
-            className={`h-3 w-3 rounded-full transition-all ${
-              index === activeIndex ? 'bg-blue-600 w-6' : 'bg-gray-400'
+            className={`h-3 w-3 rounded-full transition-all border-2 ${
+              index === activeIndex ? 'bg-[#f875aa] w-6' : ' bg-[#aedefc] w-3'
             }`}
             onClick={() => handleClick(index)}
             aria-label={`Go to product ${index + 1}`}

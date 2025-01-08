@@ -55,24 +55,24 @@ export default function CertificationSlider() {
   }, [])
 
   return (
-    <div className="relative max-w-full mx-auto p-4 overflow-hidden">
-      <h2 className="text-2xl font-bold text-center mb-6">Certifications</h2>
+    <div className="relative max-w-full mx-auto p-4 ">
+      <h2 className="text-3xl font-bold text-center mb-6 text-gray-800">Certifications</h2>
       <p className="text-lg sm:text-xl text-gray-600 mb-6">
               IMF life sciences manufacturing facility is a certified company with the following certifications.
             </p>
       <div ref={sliderRef} className="flex overflow-hidden">
-        <div ref={sliderContentRef} className="flex space-x-4">
+        <div ref={sliderContentRef} className="flex space-x-4 me-4">
           {certifications.map((cert) => (
             <div
               key={cert.id}
-              className={`flex-shrink-0 ${cert.color} rounded-lg p-4 w-48 h-48 flex flex-col items-center justify-center shadow-md transition-transform hover:scale-105`}
+              className={`flex-shrink-0 ${cert.color} rounded-xl p-4 w-48 h-48 flex flex-col items-center justify-center shadow-md transition-transform hover:scale-105`}
             >
               <Image
                 src={cert.logo}
                 alt={`${cert.name} logo`}
-                width={200}
-                height={200}
-                className="mb-2"
+                width={130}
+                height={10}
+                className="mb-2 "
               />
               <span className="text-gray-800 font-semibold text-center">
                 {cert.name}

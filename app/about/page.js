@@ -14,27 +14,27 @@ export default function AboutPage() {
       <AnimatedContent>
         <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <section className="banner mb-16">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#f875aa] mb-6 text-center">About BabyNurture</h1>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#f875aa] mb-6 text-center">About IMF</h1>
             <p className="text-lg sm:text-xl text-gray-600 mb-8 text-center max-w-3xl mx-auto">
-              At BabyNurture, we're dedicated to providing the best nutrition for your little ones. Our journey began with a simple mission: to create baby formula that's as close to nature as possible.
+              At IMF, we're dedicated to providing the best nutrition for your little ones. Our journey began with a simple mission: to create baby formula that's as close to nature as possible.
             </p>
           </section>
 
           <section className="our-story mb-16 bg-[#ffdfdf] rounded-lg p-8">
             <div className="flex flex-col md:flex-row items-center">
               <div className="md:w-1/2 mb-8 md:mb-0 md:pr-8">
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#f875aa] mb-4">Our Story</h2>
+                <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-4">Story Of IMF</h2>
                 <p className="text-gray-600 mb-4">
-                  Founded by parents who understand the importance of quality nutrition, BabyNurture was born out of love and a commitment to excellence. We've partnered with leading nutritionists and pediatricians to develop formulas that support your baby's growth and development.
+                  Founded by parents who understand the importance of quality nutrition, IMF was born out of love and a commitment to excellence. We've partnered with leading nutritionists and pediatricians to develop formulas that support your baby's growth and development.
                 </p>
                 <p className="text-gray-600">
                   Our team is passionate about creating products that give parents peace of mind and babies the best start in life.
                 </p>
               </div>
-              <div className="md:w-1/2">
+              <div className="cta md:w-1/2">
                 <Image
                   src="/baby_crawl.jpg"
-                  alt="BabyNurture founders"
+                  alt="IMF founders"
                   width={400}
                   height={300}
                   className="rounded-lg shadow-lg"
@@ -77,12 +77,12 @@ export default function AboutPage() {
 
           </section>
 
-              <section>
-                <HorizontalSlider/>
-              </section>
+          <section className='my-12'>
+            <HorizontalSlider/>
+          </section>
 
-          <section className="cta text-center">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#f875aa] mb-4">Join the BabyNurture Family</h2>
+          <section className="cta text-center my-12">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#f875aa] mb-4">Join the IMF Family</h2>
             <p className="text-lg sm:text-xl text-gray-600 mb-6">
               Experience the difference of thoughtfully crafted baby formula. Your little one deserves the best start in life.
             </p>
