@@ -144,11 +144,11 @@ body {
 
 @keyframes splash {
   0% {
-    transform: translateX(-50%) translateY(200px) scaleZ(0);
+    transform: translateX(-50%) translateY(200px)  scale(1.2);
 
   }
   100% {
-    transform: translateX(-50%) translateY(0px) scaleZ(1);
+    transform: translateX(-50%) translateY(0px) scale(1.2);
   }
   
 }
@@ -156,7 +156,7 @@ body {
 .milk-splash-bottom {
   position: absolute;
   left: 70%;
-  transform: translateX(-50%);
+  transform: translateX(-50%) ;
   z-index: 3;
   animation: splash 1.5s ease-out 1;
 }
@@ -167,7 +167,7 @@ body {
   }
   
   .milk-splash-bottom{
-    scale:1.2;
+    transform:translateX(-50%) scale(1.2);
   }
   
 }
