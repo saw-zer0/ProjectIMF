@@ -1,15 +1,12 @@
 import Image from 'next/image'
 import { Button } from "@/components/ui/button"
-import Header from '@/components/Header'
 import AnimatedContent from '@/components/AnimatedContent'
-import SquigglyBackground from '@/components/SquigglyBackground'
 import HorizontalSlider from '@/components/HorizontalSlider'
 import Link from 'next/link'
 
 export default function AboutPage() {
   return (
     <div className="min-h-screen bg-[#fff6f6]">
-      <SquigglyBackground />
 
       <AnimatedContent>
         <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">

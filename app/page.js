@@ -2,30 +2,29 @@ import Image from 'next/image'
 import { Button } from "@/components/ui/button"
 import { Heart, Star, Shield, Truck } from 'lucide-react'
 
-import ProductCard from '@/components/ProductCard'
 import TestimonialCard from '@/components/TestimonialCard'
 import AnimatedContent from '@/components/AnimatedContent'
-import SquigglyBackground from '@/components/SquigglyBackground'
 import ProductCarousel from '@/components/ProductCarousel'
+import HeroWave from '@/components/HeroWave'
 import Link from 'next/link'
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#fff6f6]">
-      <SquigglyBackground />
 
 
       <AnimatedContent>
-        <main className="mx-auto">
-          <section className="hero py-12  md:px-12 flex justify-center relative">
+        <main className="mx-auto bg-baby-pink relative">
+          <section className="hero pt-12 overflow-hidden md:px-12 flex justify-center relative">
+            <HeroWave/>
             <Image
               src="/milk_splash_bottom.png"
               alt="Happy baby with our formula"
               width={600}
               height={400}
-              className="milk-splash-bottom"
+              className="milk-splash-bottom bottom-5 md:-bottom-6 xl:bottom-10"
             /> 
-            <div className=" container md:w-2/3 text-left mb-8 md:mb-0 ps-8 md:ps-12">
+            <div className=" container md:w-2/3 text-left mb-8 md:mb-0 px-2 md:ps-12">
               <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4"><span className=' rounded-xl p-2 bg-[#f875aa] text-[#aedefc]'>Nurturing</span> Your Baby </h1>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4">with Love</h1>
             <Link href="/products">
@@ -39,7 +38,7 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="md:px-24 features py-12 bg-[#ffdfdf] rounded-lg shadow-lg ">
+          <section className="relative md:px-24 features pb-12 md:pb-24 bg-[#ffdfdf] rounded-lg shadow-lg z-20">
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-8">Why Choose Our Formula?</h2>
             <div className=" grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
               {[

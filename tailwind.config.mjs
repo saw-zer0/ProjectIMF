@@ -48,7 +48,13 @@ export default {
   				'3': 'hsl(var(--chart-3))',
   				'4': 'hsl(var(--chart-4))',
   				'5': 'hsl(var(--chart-5))'
-  			}
+  			},
+			"baby-pink": {
+				DEFAULT: '#ffdfdf',
+			},
+			"baby-blue": {
+				DEFAULT: '#aedefc',
+			}
   		},
   		borderRadius: {
   			lg: 'var(--radius)',

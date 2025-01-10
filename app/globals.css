@@ -71,10 +71,14 @@ body {
   }
 }
 
+.body{
+  background-color: #aedefc;
+}
+
 .hero{
   position: relative;
   height: 75vh;
-  overflow: hidden;
+  /* overflow: hidden; */
   position: relative;
   background-color: #aedefc;
 }
@@ -110,20 +114,6 @@ body {
 } */
 
 
-@media screen and (max-width: 768px){
-  .hero {
-    height: 80vh;
-  }
-  
-}
-
-.milk-splash-bottom{
-  position: absolute;
-  bottom: -30px;
-  left: 70%;
-  transform: translateX(-50%);
-  z-index: 10;
-}
 
 @keyframes spin {
   0% {
@@ -164,5 +154,20 @@ body {
 }
 
 .milk-splash-bottom {
+  position: absolute;
+  left: 70%;
+  transform: translateX(-50%);
+  z-index: 3;
   animation: splash 1.5s ease-out 1;
+}
+
+@media screen and (max-width: 425){
+  .hero {
+    height: 90vh;
+  }
+  
+  .milk-splash-bottom{
+    scale:1.2;
+  }
+  
 }
