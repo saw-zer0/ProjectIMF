@@ -6,6 +6,7 @@ import TestimonialCard from '@/components/TestimonialCard'
 import AnimatedContent from '@/components/AnimatedContent'
 import ProductCarousel from '@/components/ProductCarousel'
 import HeroWave from '@/components/HeroWave'
+import Wave2 from '@/components/Wave2'
 import Link from 'next/link'
 
 export default function Home() {
@@ -14,7 +15,7 @@ export default function Home() {
 
 
       <AnimatedContent>
-        <main className="mx-auto bg-baby-pink relative">
+        <main className="mx-auto relative">
           <section className="hero pt-12 overflow-hidden md:px-12 flex justify-center relative">
             <HeroWave/>
             <Image
@@ -38,7 +39,7 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="relative md:px-24 features pb-12 md:pb-24 bg-[#ffdfdf] rounded-lg shadow-lg z-20">
+          <section className="relative md:px-24 features pb-12 md:pb-24 bg-[#ffdfdf] rounded-lg z-20">
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-8">Why Choose Our Formula?</h2>
             <div className=" grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
@@ -56,8 +57,8 @@ export default function Home() {
               ))}
             </div>
           </section>
-
-          <section className="products py-12">
+              <Wave2/>
+          <section className="products -mt-12 pb-12">
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-8">Our Products</h2>
             <ProductCarousel />
             <Link href="/products">
@@ -66,7 +67,7 @@ export default function Home() {
             </Link>
           </section>
 
-          <section className=" testimonials px-12 md:px-24 py-12 bg-[#aedefc] rounded-lg mb-12">
+          <section className=" testimonials px-12 md:px-24 py-12 bg-baby-blue rounded-lg mb-12">
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-white mb-8">See What Others Say</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[

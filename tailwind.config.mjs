@@ -53,7 +53,8 @@ export default {
 				DEFAULT: '#ffdfdf',
 			},
 			"baby-blue": {
-				DEFAULT: '#aedefc',
+				// DEFAULT: '#aedefc',
+				DEFAULT: '#60a5fa',
 			}
   		},
   		borderRadius: {
@@ -64,4 +65,5 @@ export default {
   	}
   },
   plugins: [require("tailwindcss-animate")],
+
 };
