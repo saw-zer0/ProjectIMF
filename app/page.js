@@ -37,7 +37,7 @@ export default function Home() {
               </Link>
             </div>
             <div className="product ">
-              <div className='tin-can'>
+              <div className='tin-can' >
                 </div>
             </div>
           </section>
