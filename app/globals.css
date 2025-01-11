@@ -112,15 +112,11 @@ body {
 }
 
 .hero .product .tin-can{
-  background: 
-    url('../public/imf_wrapper.png') var(--left) 0,
-    url('../public/tin_can.png') ;
+
   background-size: auto 100%;
   width: 250px;
   aspect-ratio: 3/4;
-  background-blend-mode: multiply;
-  mask-image: url('../public/tin_can.png');
-  mask-size: auto 100%;
+
   transition: 0.4s;
 }
 

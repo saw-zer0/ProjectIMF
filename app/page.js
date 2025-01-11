@@ -20,7 +20,13 @@ export default function Home() {
       <AnimatedContent>
         <main className="mx-auto relative">
           <div className="bg-baby-pink animate-none">
-          <section className="hero hero-mask pt-12 overflow-hidden md:px-12 flex justify-center relative">
+          <section className="hero pt-12 overflow-hidden md:px-12 flex justify-center relative"
+            style={{
+              mask: `url('/HeroWave.svg') bottom/contain no-repeat, linear-gradient(#000 0 0)`,
+              maskComposite: 'exclude',
+              marginBottom: '-1px',
+            }}
+          >
             <Image
               src="/milk_splash_bottom.png"
               alt="Happy baby with our formula"
@@ -37,7 +43,13 @@ export default function Home() {
               </Link>
             </div>
             <div className="product ">
-              <div className='tin-can' >
+              <div className='tin-can' style={{
+                background: `url('/imf_wrapper.png') var(--left) 0, url('/tin_can.png')`,
+                backgroundSize: 'auto 100%',
+                backgroundBlendMode: 'multiply',
+                maskImage: `url('/tin_can.png')`,
+                maskSize: 'auto 100%',
+              }}>
                 </div>
             </div>
           </section>
