@@ -26,9 +26,9 @@ export default function Header() {
   ]
 
   return (
-    <header className="bg-[#fff6f6] py-4 px-6">
+    <header className="bg-[#fff6f6] py-2 px-6">
       <div className="container mx-auto flex justify-between items-center">
-        <Image src="/logo.png" alt="IMF logo" width={80} height={24} />
+        <Image src="/logo.png" alt="IMF logo" width={innerWidth>768?80:60} height={24} />
         <nav className="hidden md:block">
           <ul className="flex justify-center space-x-6">
             {menuItems.map((item, index) => (

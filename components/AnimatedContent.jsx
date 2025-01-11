@@ -11,7 +11,6 @@ export default function AnimatedContent({ children }) {
     // Existing animations
     gsap.from('.hero', {
       opacity: 0,
-      y: 50,
       duration: 1,
       ease: 'power3.out'
     })

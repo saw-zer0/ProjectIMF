@@ -1,6 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Londrina+Shadow&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+.londrina-shadow-regular {
+  font-family: "Londrina Shadow", serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 4rem;
+}
 
 body {
   font-family: Arial, Helvetica, sans-serif;
@@ -78,10 +87,18 @@ body {
 .hero{
   position: relative;
   height: 75vh;
-  /* overflow: hidden; */
+  border-width: 0px;
   position: relative;
   background: linear-gradient(0deg, #60a5fa 0%, #aedefc 100%);
   background-color: #60a5fa;
+  /* mask: url('../public/HeroWave.svg') bottom/contain no-repeat, linear-gradient(#000 0 0);
+  mask-composite: exclude; */
+}
+
+.hero-mask{
+  mask: url('../public/HeroWave.svg') bottom/contain no-repeat, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  margin-bottom: -1px;
 }
 
 .hero .product{
@@ -153,6 +170,16 @@ body {
   }
   
 }
+@keyframes splash-mobile {
+  0% {
+    transform: translateX(-50%) translateY(200px)  scale(1.5);
+
+  }
+  100% {
+    transform: translateX(-50%) translateY(0px) scale(1.5);
+  }
+  
+}
 
 .milk-splash-bottom {
   position: absolute;
@@ -163,12 +190,17 @@ body {
 }
 
 @media screen and (max-width: 425){
-  .hero {
-    height: 90vh;
-  }
+
   
   .milk-splash-bottom{
-    transform:translateX(-50%) scale(1.2);
+    transform:translateX(-50%) scale(1.5);
+    animation: splash-mobile 1.5s ease-out 1;
   }
   
+}
+
+
+.about-mask{
+  mask: url('../public/AboutMask.svg') bottom/contain no-repeat, linear-gradient(#000 0 0);
+  mask-composite: exclude;
 }

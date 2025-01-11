@@ -110,7 +110,7 @@ export default function ProductCarousel() {
   }
 
   return (
-    <div className="container mx-auto py-8 relative min-h-fit w-full   perspective-1000">
+    <div className="container mx-auto relative min-h-fit w-full   perspective-1000">
       <div className="absolute " />
       
       {/* Navigation Buttons */}
