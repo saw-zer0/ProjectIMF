@@ -118,14 +118,14 @@ export default function Home() {
               />
           </section>
 
-          <section className="relative testimonials px-12 md:px-24 py-12 rounded-b-lg mb-12  bg-gradient-to-b from-[#60a5fa] to-[#60a5fa]">
+          <section className="relative testimonials px-12 md:px-24 py-12 rounded-b-lg mb-12  bg-gradient-to-b from-[#ffdfdf] from-1% to-[#60a5fa]">
           <div className='absolute top-0 left-0 w-full h-full  bg-[#ffdfdf]'
             style={{
                 mask: `url('/Wave2.svg') top/cover no-repeat`,
                 
             }}
             />
-            <h2 className="londrina-shadow-regular relative text-3xl font-bold text-center  mb-8 z-50 text-[#f875aa] ">See What Others Say</h2>
+            <h2 className="londrina-shadow-regular relative text-2xl sm:text-3xl md:text-4xl font-bold text-center  mb-8 z-50 text-[#f875aa] ">See What Others Say</h2>
             <div className="relative h-2 w-20 mx-auto rounded-full bg-gradient-to-r from-pink-300 to-blue-300 mb-4 mt-8 z-50"></div>
 
               <TestimonialSection/>
