@@ -13,6 +13,7 @@ import Link from 'next/link'
 import AboutUs from '@/components/AboutSection'
 import HeroWave from '@/components/HeroWave'
 import { Carousel } from '@/components/Carousel'
+import TestimonialSection from '@/components/TestimonialCard'
 
 export default function Home() {
   return (
@@ -107,23 +108,15 @@ export default function Home() {
               
 
 
-          <section className="relative testimonials px-12 md:px-24 py-12 bg-baby-blue rounded-b-lg mb-12">
+          <section className="relative testimonials px-12 md:px-24 py-12 rounded-b-lg mb-12  bg-gradient-to-b from-[#60a5fa] to-[#60a5fa]">
           <div className='absolute top-0 left-0 w-full h-full  bg-[#ffdfdf]'
             style={{
                 mask: `url('/Wave2.svg') top/cover no-repeat`,
                 
             }}
             />
-            <h2 className="text-2xl sm:text-3xl font-bold text-center text-white mb-8">See What Others Say</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {[
-                { name: "Sarah M.", quote: "This formula has been a lifesaver for us. Our little one loves it!" },
-                { name: "John D.", quote: "We've tried many formulas, but this is by far the best." },
-                { name: "Emily L.", quote: "The peace of mind this formula gives us is priceless." }
-              ].map((testimonial, index) => (
-                <TestimonialCard key={index} testimonial={testimonial} />
-              ))}
-            </div>
+            <h2 className="relative text-2xl sm:text-3xl font-bold text-center text-white mb-8 z-50 ">See What Others Say</h2>
+              <TestimonialSection/>
           </section>
 
           <section className="cta py-12 text-center">
