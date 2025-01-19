@@ -93,6 +93,8 @@ body {
 
 
 
+
+
 /* .hero-mask{
   mask: url('../public/HeroWave.svg') bottom/contain no-repeat, linear-gradient(#000 0 0);
   mask-composite: exclude;
@@ -183,6 +185,9 @@ body {
 
 @media screen and (max-width: 425){
 
+  .hero{
+    max-height: 70vh;
+  }
   
   .milk-splash-bottom{
     transform:translateX(-50%) scale(1.5);

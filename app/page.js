@@ -105,7 +105,7 @@ export default function Home() {
           </section>
           </div>
               
-          <section className="cta py-12 text-center bg-gradient-to-b from-[#ffdfdf] from-20%  via-[#ffffff] via-80% to-[#ffdfdf]">
+          <section className="cta py-12 text-center bg-gradient-to-b from-[#ffdfdf] from-3%  via-[#ffffff] via-80% to-[#ffdfdf]">
               <h2 className=" londrina-shadow-regular text-3xl font-bold text-[#f875aa] mb-4">You Can Find Us At</h2>
               <div className="h-2 w-20 mx-auto rounded-full bg-gradient-to-r from-pink-300 to-blue-300 mb-4 mt-8 "></div>
               
