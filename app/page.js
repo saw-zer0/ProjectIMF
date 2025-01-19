@@ -110,7 +110,7 @@ export default function Home() {
           <section className="relative testimonials px-12 md:px-24 py-12 bg-baby-blue rounded-b-lg mb-12">
           <div className='absolute top-0 left-0 w-full h-full  bg-[#ffdfdf]'
             style={{
-                mask: `url('/Wave2.svg') top/contain no-repeat`,
+                mask: `url('/Wave2.svg') top/cover no-repeat`,
                 
             }}
             />

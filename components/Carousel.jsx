@@ -10,17 +10,17 @@ const banners = [
   { component: FeaturedProductBanner, 
     props: { title: "New Arrival", 
     product: "Ultra Comfort Headphones" },
-    background: "background1.jpg"
+    background: "Background1.jpg"
   },
   { component: ProductCollectionBanner, 
     props: { title: "Summer Collection", 
     products: ["Sunglasses", "Beach Towel", "Flip Flops"] } ,
-    background: "background2.jpeg"
+    background: "Background2.jpeg"
 
   },
   { component: SpecialOfferBanner, 
     props: { title: "Limited Time Offer", discount: "20% OFF" } ,
-    background: "background3.jpg"
+    background: "Background3.jpg"
 
   },
 ]
