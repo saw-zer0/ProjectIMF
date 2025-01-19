@@ -105,15 +105,15 @@ export default function Home() {
           </section>
           </div>
               
-          <section className="cta py-12 text-center">
+          <section className="cta py-12 text-center bg-gradient-to-b from-[#ffdfdf] from-20%  via-[#ffffff] via-80% to-[#ffdfdf]">
               <h2 className=" londrina-shadow-regular text-3xl font-bold text-[#f875aa] mb-4">You Can Find Us At</h2>
-      <div className="h-2 w-20 mx-auto rounded-full bg-gradient-to-r from-pink-300 to-blue-300 mb-4 mt-8 "></div>
+              <div className="h-2 w-20 mx-auto rounded-full bg-gradient-to-r from-pink-300 to-blue-300 mb-4 mt-8 "></div>
               
               <Image
               src="/map.png"
               alt="Our Location"
-              width={1000}
-              height={700}
+              width={800}
+              height={500}
               className="mx-auto"
               />
           </section>
@@ -125,7 +125,9 @@ export default function Home() {
                 
             }}
             />
-            <h2 className="relative text-2xl sm:text-3xl font-bold text-center text-white mb-8 z-50 ">See What Others Say</h2>
+            <h2 className="londrina-shadow-regular relative text-3xl font-bold text-center  mb-8 z-50 text-[#f875aa] ">See What Others Say</h2>
+            <div className="relative h-2 w-20 mx-auto rounded-full bg-gradient-to-r from-pink-300 to-blue-300 mb-4 mt-8 z-50"></div>
+
               <TestimonialSection/>
           </section>
 
