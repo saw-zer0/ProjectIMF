@@ -89,9 +89,10 @@ body {
   height: 75vh;
   border-width: 0px;
   position: relative;
-  background: linear-gradient(0deg, #60a5fa 0%, #aedefc 100%);
-  background-color: #60a5fa;
+  background: linear-gradient(0deg,  #ffdfdf 0%,#60a5fa 2%, #aedefc 100%);
 }
+
+
 
 /* .hero-mask{
   mask: url('../public/HeroWave.svg') bottom/contain no-repeat, linear-gradient(#000 0 0);
@@ -119,6 +120,7 @@ body {
 
   transition: 0.4s;
 }
+
 
 
 
@@ -151,21 +153,22 @@ body {
 
 @keyframes splash {
   0% {
-    transform: translateX(-50%) translateY(200px)  scale(1.2);
+    transform: translateX(-50%) translateY(-200px)  scale(1);
 
   }
   100% {
-    transform: translateX(-50%) translateY(0px) scale(1.2);
+    transform: translateX(-50%) translateY(0px) scale(1);
   }
   
 }
 @keyframes splash-mobile {
   0% {
-    transform: translateX(-50%) translateY(200px)  scale(1.5);
-
+    transform: translateX(-50%) translateY(-200px)  scale(1.5);
+    opacity: 0;
   }
   100% {
     transform: translateX(-50%) translateY(0px) scale(1.5);
+    opacity: 1;
   }
   
 }
@@ -173,8 +176,9 @@ body {
 .milk-splash-bottom {
   position: absolute;
   left: 70%;
-  transform: translateX(-50%) scale(1.2);
-  z-index: 3;
+  top: -10%;
+  transform: translateX(-50%) scale(1);
+
   animation: splash 1.5s ease-out 1;
 }
 
@@ -185,6 +189,8 @@ body {
     transform:translateX(-50%) scale(1.5);
     animation: splash-mobile 1.5s ease-out 1;
   }
-  
+  .carousel-item{
+    transform: translateX(0%);
+  }
 }
 

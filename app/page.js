@@ -11,30 +11,32 @@ import Wave3 from '@/components/Wave3'
 import Wave4 from '@/components/Wave4'
 import Link from 'next/link'
 import AboutUs from '@/components/AboutSection'
+import HeroWave from '@/components/HeroWave'
+import { Carousel } from '@/components/Carousel'
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#fff6f6]">
+    <div className="min-h-screen bg-baby-pink overflow-hidden">
 
 
       <AnimatedContent>
-        <main className="mx-auto relative">
-          <div className="bg-baby-pink animate-none">
-          <section className="hero pt-12 overflow-hidden md:px-12 flex justify-center relative"
+        <main className="mx-auto relative ">
+          <div className="animate-none">
+          <section className=" hero border-hidden flex justify-center relative "
             style={{
-              mask: `url('/HeroWave.svg') bottom/contain no-repeat, linear-gradient(#000 0 0)`,
+              mask: `url('/HeroWave.svg') bottom/cover no-repeat, linear-gradient(#000 0 0)`,
               maskComposite: 'exclude',
-              marginBottom: '-1px',
+              borderBottom: '0px solid #000',
             }}
-          >
-            <Image
-              src="/milk_splash_bottom.png"
+            >
+              <Image
+              src="/milk_fall.png"
               alt="Happy baby with our formula"
-              width={600}
+              width={800}
               height={400}
-              className="milk-splash-bottom bottom-5 md:-bottom-6 xl:bottom-10"
+              className="milk-splash-bottom top-10 z-1 md:-top-0"
               /> 
-            <div className=" container md:w-2/3 text-left mb-8 md:mb-0 px-2 md:ps-12">
+            <div className="relative md:w-2/3 text-left pt-24 mb-8 md:mb-0 px-2 md:ps-12 z-3">
               <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4"><span className=' rounded-xl p-2 bg-[#f875aa] text-[#aedefc]'>Nurturing</span> Your Baby </h1>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4">with Love</h1>
             <Link href="/products">
@@ -52,27 +54,35 @@ export default function Home() {
               }}>
                 </div>
             </div>
+            <div className="absolute bottom-0 left-0 w-full h-6  bg-[#ffffff] z-[100]"/>
           </section>
 
-          <section className=" about-us text-white  px-12 md:px-24">
-
+          <section className=" about-us text-white  md:px-12 lg:px-24 -mt-1 bg-baby-pink z-50">
             <AboutUs />
             {/* <BackgroundBlobs /> */}
           </section>
           </div>
+          {/* <Wave3/> */}
 
-          <section className="products bg-[#fff6f6]">
-          <Wave3/>
-          <div className='-mt-18'>
-            <h2 className="relative text-2xl sm:text-3xl font-bold text-center text-[#f875aa] z-30">Our Products</h2>
+          <section className=" relative features "
+
+          >
+
+          <Carousel/>  
+          </section>
+          <section className="products bg-gradient-to-b from-[ffdfdf] to-indigo-400">
+          <div className='mt-12 relative'>
+            <h2 className=" relative londrina-shadow-regular text-3xl font-bold text-center text-[#f875aa]">Our Products</h2>
+      <div className="h-2 w-20 mx-auto rounded-full bg-gradient-to-r from-pink-300 to-blue-300 mb-4 mt-8 "></div>
+            
             <ProductCarousel />
             <Link href="/products">
-            <Button variant="outline" className="block mx-auto mt-24 bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]" >
+            <Button variant="outline" className="block mx-auto bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]" >
               View More ...</Button>
             </Link>
             </div>
           </section>
-          <div className='-mt-12'>
+          <div className='-mt-48'>
             <Wave4/>
           <section className="relative md:px-24 features pb-12 md:pb-24 bg-[#ffdfdf] rounded-lg z-20">
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] pt-4 -mt-2 mb-8">Why Choose Our Formula?</h2>
@@ -93,11 +103,17 @@ export default function Home() {
             </div>
           </section>
           </div>
-              <Wave2/>
+              {/* <Wave2/> */}
               
 
 
-          <section className=" testimonials px-12 md:px-24 py-12 bg-baby-blue rounded-b-lg mb-12">
+          <section className="relative testimonials px-12 md:px-24 py-12 bg-baby-blue rounded-b-lg mb-12">
+          <div className='absolute top-0 left-0 w-full h-full  bg-[#ffdfdf]'
+            style={{
+                mask: `url('/Wave2.svg') top/contain no-repeat`,
+                
+            }}
+            />
             <h2 className="text-2xl sm:text-3xl font-bold text-center text-white mb-8">See What Others Say</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[

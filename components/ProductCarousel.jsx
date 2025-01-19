@@ -40,17 +40,17 @@ const products = [
     image: "/IMF_6.png",
     color: "#4b8c48"
   },
-  // {
-  //   id: 7,
-  //   name: "IMF Premium LBW",
-  //   image: "/tin_can.png",
-  //   color: "#2196F3"
-  // }
+  {
+    id: 7,
+    name: "IMF Premium LBW",
+    image: "/tin_can.png",
+    color: "#2196F3"
+  }
 ]
 
 export default function ProductCarousel() {
   const containerRef = useRef(null)
-  const [activeIndex, setActiveIndex] = useState(3) // Start with middle item
+  const [activeIndex, setActiveIndex] = useState(4) // Start with middle item
 
   useEffect(() => {
     const container = containerRef.current
@@ -65,6 +65,11 @@ export default function ProductCarousel() {
         let position = index - activeIndex
         
         // Calculate x position with equal spacing
+        if (position < -3) {
+          position += products.length
+        }else if (position > 3) {
+          position -= products.length
+        }
         const x = position * spacing
         
         // Calculate z position for arc effect
@@ -110,7 +115,7 @@ export default function ProductCarousel() {
   }
 
   return (
-    <div className="container mx-auto relative min-h-fit w-full   perspective-1000">
+    <div className="container overflow-hidden mx-auto relative min-h-fit w-full   perspective-1000">
       <div className="absolute " />
       
       {/* Navigation Buttons */}
@@ -132,15 +137,15 @@ export default function ProductCarousel() {
       {/* Carousel Container */}
       <div 
         ref={containerRef}
-        className="relative h-[65vh] w-full preserve-3d"
+        className="relative h-[80vh] w-full preserve-3d"
         style={{ perspective: "1000px" }}
       >
         {products.map((product, index) => (
           <div
             key={product.id}
-            className={`carousel-item absolute left-1/3 md:left-1/2 top-1/4 h-[220px] w-[150px] md:h-[300px] md:w-[220px] lg:h-[350px] lg:w-[250px] -translate-x-1/2 -translate-y-1/2 cursor-pointer transition-shadow duration-300 hover:shadow-2xl`}
+            className={`carousel-item absolute left-1/2 top-1/4 h-[220px] w-[150px] md:h-[300px] md:w-[220px] lg:h-[350px] lg:w-[250px] md:-translate-x-1/2 -translate-y-1/2 cursor-pointer transition-shadow duration-300 hover:shadow-2xl`}
             onClick={() => handleClick(index)}
-            style={{ transform: `translateZ(0px)` }}
+            style={{ transform: `translateX(-50%)` }}
           >
             <div 
               className="relative h-full w-full rounded-lg shadow-xl"
