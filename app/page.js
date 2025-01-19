@@ -104,9 +104,19 @@ export default function Home() {
             </div>
           </section>
           </div>
-              {/* <Wave2/> */}
               
-
+          <section className="cta py-12 text-center">
+              <h2 className=" londrina-shadow-regular text-3xl font-bold text-[#f875aa] mb-4">You Can Find Us At</h2>
+      <div className="h-2 w-20 mx-auto rounded-full bg-gradient-to-r from-pink-300 to-blue-300 mb-4 mt-8 "></div>
+              
+              <Image
+              src="/map.png"
+              alt="Our Location"
+              width={1000}
+              height={700}
+              className="mx-auto"
+              />
+          </section>
 
           <section className="relative testimonials px-12 md:px-24 py-12 rounded-b-lg mb-12  bg-gradient-to-b from-[#60a5fa] to-[#60a5fa]">
           <div className='absolute top-0 left-0 w-full h-full  bg-[#ffdfdf]'
