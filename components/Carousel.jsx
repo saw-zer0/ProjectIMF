@@ -1,74 +1,135 @@
-'use client'
+"use client"
 
-import React, { useState, useEffect } from 'react'
-import { FeaturedProductBanner } from './FeaturedProductBanner'
-import { ProductCollectionBanner } from './ProductCollectionBanner'
-import { SpecialOfferBanner } from './SpecialOfferBanner'
-import { WavyBorder } from './WavyBorder'
+import { useState, useEffect, useCallback, useRef } from "react"
+import Image from "next/image"
 
-const banners = [
-  { component: FeaturedProductBanner, 
-    props: { title: "New Arrival", 
-    product: "Ultra Comfort Headphones" },
-    background: "Background1.jpg"
-  },
-  { component: ProductCollectionBanner, 
-    props: { title: "Summer Collection", 
-    products: ["Sunglasses", "Beach Towel", "Flip Flops"] } ,
-    background: "Background2.jpeg"
+export default function Carousel() {
+  
+  const images = [
+    {sm:"BannerMom.png", lg:"BannerMomLong.png"},
+    {sm:"LFLBW.png" , lg:"LFLBWLong.png"},
+    {sm:"123.png" , lg:"123Long.png"}
+  ]
+  
+  const useInterval = (callback, delay) => {
+    useEffect(() => {
+      const id = setInterval(callback, delay)
+      return () => clearInterval(id)
+    }, [callback, delay])
+  }
+  const [currentIndex, setCurrentIndex] = useState(0)
+  const [isDragging, setIsDragging] = useState(false)
+  const [startX, setStartX] = useState(0)
+  const carouselRef = useRef(null)
 
-  },
-  { component: SpecialOfferBanner, 
-    props: { title: "Limited Time Offer", discount: "20% OFF" } ,
-    background: "Background3.jpg"
-
-  },
-]
-
-export function Carousel() {
-  const [currentBannerIndex, setCurrentBannerIndex] = useState(0)
-  const [isTransitioning, setIsTransitioning] = useState(false)
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setIsTransitioning(true)
-      setTimeout(() => {
-        setCurrentBannerIndex((prevIndex) => (prevIndex + 1) % banners.length)
-        setIsTransitioning(false)
-      }, 500) // Match this with the CSS transition duration
-    }, 5000) // Change banner every 5 seconds
-
-    return () => clearInterval(timer);
+  const nextSlide = useCallback(() => {
+    setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length)
   }, [])
 
-  const CurrentBanner = banners[currentBannerIndex].component
-  const currentProps = banners[currentBannerIndex].props
-  const currentBackground = banners[currentBannerIndex].background
+  const prevSlide = useCallback(() => {
+    setCurrentIndex((prevIndex) => (prevIndex - 1 + images.length) % images.length)
+  }, [])
+
+  useInterval(() => {
+    if (!isDragging) {
+      nextSlide()
+    }
+  }, 3000)
+
+  const handleDragStart = (clientX) => {
+    setIsDragging(true)
+    setStartX(clientX)
+  }
+
+  const handleDragEnd = (clientX) => {
+    setIsDragging(false)
+    const diff = startX - clientX
+    const threshold = 50 // minimum drag distance to trigger slide change
+
+    if (diff > threshold) {
+      nextSlide()
+    } else if (diff < -threshold) {
+      prevSlide()
+    }
+  }
+
+  const handleTouchStart = (e) => {
+    handleDragStart(e.touches[0].clientX)
+  }
+
+  const handleTouchEnd = (e) => {
+    handleDragEnd(e.changedTouches[0].clientX)
+  }
+
+  const handleMouseDown = (e) => {
+    handleDragStart(e.clientX)
+  }
+
+  const handleMouseUp = (e) => {
+    if (isDragging) {
+      handleDragEnd(e.clientX)
+    }
+  }
+
+  const handleMouseLeave = (e) => {
+    if (isDragging) {
+      handleDragEnd(e.clientX)
+    }
+  }
+
+  useEffect(() => {
+    const handleMouseUpOutside = (e) => {
+      if (isDragging) {
+        handleDragEnd(e.clientX)
+      }
+    }
+
+    document.addEventListener("mouseup", handleMouseUpOutside)
+    return () => {
+      document.removeEventListener("mouseup", handleMouseUpOutside)
+    }
+  }, [isDragging])
 
   return (
     <>
-            <div className='absolute botom-0 left-0 w-full h-full  '
-            style={{
-              backgroundImage: `url('/${currentBackground}')`,
-              backgroundRepeat: 'no-repeat',
-              backgroundSize: 'cover',
-              mask: `url('/Wave3.svg') top/cover`,
-              maskComposite: 'exclude',
-              WebkitMaskComposite: 'subtract', // For WebKit browsers
-              borderBottom: '0px solid #000',
-            }}
-            >
-              
-            </div>
-    <div className="relative w-full h-[80vh] overflow-hidden ">
-      <div
-        className={`absolute inset-0 transition-opacity duration-500 ${
-          isTransitioning ? 'opacity-0' : 'opacity-100'
-        }`}>
-        <CurrentBanner {...currentProps} />
-      </div>
+    <div
+      ref={carouselRef}
+      className="relative cursor-grab active:cursor-grabbing select-none h-[300] sm:h-[450px] 2xl:h-[550px] overflow-hidden"
+      style={{width: '100vw'}}
+      onTouchStart={handleTouchStart}
+      onTouchEnd={handleTouchEnd}
+      onMouseDown={handleMouseDown}
+      onMouseUp={handleMouseUp}
+      onMouseLeave={handleMouseLeave}
+    >
+      {images.map((gradient, index) => (
+        <div key={index} className={`transition-opacity duration-1000 ease-in-out ${
+            index === currentIndex ? "opacity-100" : "opacity-0"}
+          w-full h-full absolute top-0 left-0k`}
+          style={{ 
+            // backgroundImage: `url(/${gradient.lg})`, 
+            // backgroundPosition: 'center', 
+            // backgroundSize: 'cover', 
+            // backgroundRepeat: 'no-repeat', 
+            // backdropFilter: 'blur(10px)', 
+          }}
+          >
+        <div
+          className={`transition-opacity duration-1000 ease-in-out ${
+            index === currentIndex ? "opacity-100" : "opacity-0"
+          } w-full h-full absolute top-0 left-0 lg:hidden`}
+          style={{ backgroundImage: `url(/${gradient.sm})`, backgroundPosition: 'center', backgroundSize: 'contain', backgroundRepeat: 'no-repeat' }}
+        />
+        <div
+          className={`transition-opacity duration-1000 ease-in-out ${
+            index === currentIndex ? "opacity-100" : "opacity-0"
+          } w-full h-full absolute top-0 left-0 hidden lg:block`}
+          style={{ backgroundImage: `url(/${gradient.lg})`, backgroundPosition: 'center', backgroundSize: 'cover', backgroundRepeat: 'no-repeat'}}
+        />
+        </div>
+      ))}
     </div>
     </>
-  );
+  )
 }
 

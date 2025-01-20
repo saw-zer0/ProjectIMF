@@ -8,8 +8,8 @@ import { WavyBorder } from './WavyBorder'
 
 const banners = [
   { component: FeaturedProductBanner, props: { title: "New Arrival", product: "Ultra Comfort Headphones" } },
-  { component: ProductCollectionBanner, props: { title: "Summer Collection", products: ["Sunglasses", "Beach Towel", "Flip Flops"] } },
-  { component: SpecialOfferBanner, props: { title: "Limited Time Offer", discount: "20% OFF" } },
+  { component: ProductCollectionBanner, props: { title: "NUTRITION FOR TWO" , description: "Everything you and your baby\nneed to trive during pregnancy & lactation", products: ["Sunglasses", "Beach Towel", "Flip Flops"] } },
+  { component: SpecialOfferBanner, props: { title: "", discount: "20% OFF" } },
 ]
 
 export function Carousel() {

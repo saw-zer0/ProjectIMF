@@ -2,6 +2,9 @@
 
 import React, { useEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
+import Link from 'next/link'
+import { Button } from '@/components/ui/button'
+
 
 const products = [
   {
@@ -137,7 +140,7 @@ export default function ProductCarousel() {
       {/* Carousel Container */}
       <div 
         ref={containerRef}
-        className="relative h-[500px] md:h-[60vh] w-full preserve-3d"
+        className="relative min-h-[300px] h-[75vh] w-full preserve-3d"
         style={{ perspective: "1000px" }}
       >
         {products.map((product, index) => (
@@ -148,7 +151,7 @@ export default function ProductCarousel() {
             style={{ transform: `translateX(-50%)` }}
           >
             <div 
-              className="relative h-full w-full rounded-lg shadow-xl"
+              className="relative h-full w-full rounded-lg shadow-lg"
               style={{
                 background: `linear-gradient(45deg, ${product.color}, ${product.color}88)`,
                 border: `2px solid ${product.color}`,
@@ -189,6 +192,7 @@ export default function ProductCarousel() {
           />
         ))}
       </div>
+      
     </div>
   )
 }
