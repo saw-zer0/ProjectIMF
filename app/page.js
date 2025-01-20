@@ -68,7 +68,7 @@ export default function Home() {
             <div className="absolute bottom-0 left-0 w-full h-6  bg-[#ffffff] z-[100]"/>
           </section>
 
-          <section className=" about-us text-white  md:px-12 lg:px-24 -mt-1 bg-baby-pink z-50">
+          <section className="relative text-white  md:px-12 lg:px-24 -mt-1 bg-baby-pink z-50">
             <AboutUs />
           </section>
           </div>
