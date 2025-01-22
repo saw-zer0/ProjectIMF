@@ -51,7 +51,7 @@ const products = [
   }
 ]
 
-export default function ProductCarousel() {
+export default function ProductCarousel({className}) {
   const containerRef = useRef(null)
   const [activeIndex, setActiveIndex] = useState(4) // Start with middle item
 
@@ -140,7 +140,7 @@ export default function ProductCarousel() {
       {/* Carousel Container */}
       <div 
         ref={containerRef}
-        className="relative min-h-[300px] h-[75vh] w-full preserve-3d"
+        className={"relative min-h-[300px] h-[60vh] w-full preserve-3d"+" " + className}
         style={{ perspective: "1000px" }}
       >
         {products.map((product, index) => (

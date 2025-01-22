@@ -11,6 +11,7 @@ import AnimatedContent from '@/components/AnimatedContent'
 import HorizontalProductCard from '@/components/HorizontalProductCard'
 import ProductCarousel from '@/components/ProductCarousel'
 import TabbedInterface from '@/components/TabbedInterface'
+import Footer from '@/components/Footer'
 
 // gsap.registerPlugin(ScrollTrigger)
 
@@ -24,7 +25,8 @@ export default function ProductPage() {
   const heroRef = useRef(null)
 
   return (
-    <div className="min-h-screen bg-[#fff6f6] relative overflow-hidden">
+    <>
+    <div className="min-h-screen bg-gradient-to-b from-[#fff6f6] to-[#ffffff] relative overflow-hidden">
       <AnimatedContent>
       <main className="container mx-auto md:px-4 py-8 relative z-10">
         <section ref={heroRef} className="banner text-center mb-16">
@@ -33,7 +35,7 @@ export default function ProductPage() {
             Discover our range of carefully crafted formulas, designed to support your baby's growth and development at every stage.
           </p>
         </section>
-        <ProductCarousel />
+        <ProductCarousel className="h-[50vh]"/>
 
         <TabbedInterface />
 
@@ -45,6 +47,7 @@ export default function ProductPage() {
       <FloatingImage src="/placeholder.svg?height=50&width=50" alt="Pacifier" className="bottom-1/4 left-20" /> */}
       </AnimatedContent>
     </div>
+    </>
   )
 }
 

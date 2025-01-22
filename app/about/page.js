@@ -6,7 +6,7 @@ import Link from 'next/link'
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-[#fff6f6]">
+    <div className="min-h-screen bg-gradient-to-b from-[#fff6f6] to-[#ffffff]">
 
       <AnimatedContent>
         <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -18,7 +18,7 @@ export default function AboutPage() {
           </section>
 
           <section className="our-story mb-16 bg-[#ffdfdf] rounded-lg p-8">
-            <div className="flex flex-col md:flex-row items-center">
+            <div className="flex flex-col md:flex-row items-center justify-center w-full">
               <div className="md:w-1/2 mb-8 md:mb-0 md:pr-8">
                 <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-4">Story Of IMF</h2>
                 <p className="text-gray-600 mb-4">
@@ -28,7 +28,7 @@ export default function AboutPage() {
                   Our team is passionate about creating products that give parents peace of mind and babies the best start in life.
                 </p>
               </div>
-              <div className="cta md:w-1/2">
+              <div className="cta ">
                 <Image
                   src="/baby_crawl.jpg"
                   alt="IMF founders"

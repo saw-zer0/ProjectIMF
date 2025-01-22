@@ -10,7 +10,7 @@ const certifications = [
   { id: 3, name: 'WHO/GMP', color: 'bg-green-200', logo: '/gmp.png' },
   { id: 4, name: 'ISO 9001', color: 'bg-yellow-200', logo: '/iso.png' },
   { id: 5, name: 'FSSAI', color: 'bg-purple-200', logo: '/fssai.webp' },
-  { id: 6, name: 'GON (Government of Nepal)', color: 'bg-orange-200', logo: '/b-corp-logo.svg' },
+  { id: 6, name: 'GON (Government of Nepal)', color: 'bg-orange-200', logo: '/GON_logo.png' },
 ]
 
 export default function CertificationSlider() {

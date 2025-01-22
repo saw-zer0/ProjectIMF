@@ -37,7 +37,9 @@ const TestimonialCard = ({ name, role, testimonial, avatarSrc }) => (
 );
 
 const TestimonialSection = () => (
-  <section style={styles.section}>
+  <section style={styles.section}
+
+  >
     <div className='grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 md:gap-16 lg:gap-24  '>
       {testimonials.map((testimonial, index) => (
         <TestimonialCard key={index} {...testimonial} />
@@ -47,6 +49,7 @@ const TestimonialSection = () => (
 );
 
 const styles = {
+
   section: {
     padding: '48px 16px',
     maxWidth: '1200px',

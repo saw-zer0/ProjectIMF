@@ -28,7 +28,9 @@ export default function Header() {
   return (
     <header className="bg-[#fff6f6] py-2 md:py-1 px-4 lg:container">
       <div className="mx-auto flex justify-between items-center">
+        <Link href="/" >
         <Image src="/logo.png" alt="IMF logo" width={80} height={34} />
+        </Link>
         <nav className="hidden md:block">
           <ul className="flex justify-center space-x-6">
             {menuItems.map((item, index) => (
@@ -54,7 +56,7 @@ export default function Header() {
           <DrawerContent>
             <DrawerHeader>
               <DrawerTitle>Menu</DrawerTitle>
-              <DrawerDescription>Navigate our baby formula website</DrawerDescription>
+              {/* <DrawerDescription>Navigate our baby formula website</DrawerDescription> */}
             </DrawerHeader>
             <nav className="px-4">
               <ul className="space-y-4">
@@ -73,7 +75,7 @@ export default function Header() {
             </nav>
             <DrawerFooter>
 
-              <Link href={"/contact"} className="rounded-lg p-3  bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]">
+              <Link href={"/contact"} className=" text-center rounded-lg p-3  bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5]">
                 Get In Touch
               </Link>
               <DrawerClose asChild>

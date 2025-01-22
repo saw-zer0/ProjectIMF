@@ -14,16 +14,21 @@ import AboutUs from '@/components/AboutSection'
 import HeroWave from '@/components/HeroWave'
 import Carousel from '@/components/Carousel'
 import TestimonialSection from '@/components/TestimonialCard'
+import StickyContactBubble from '@/components/StickyContactBubble'
+import Footer from '@/components/Footer'
+
+
 
 export default function Home() {
   return (
+    <>
     <div className="min-h-screen bg-baby-pink overflow-hidden">
 
 
       <AnimatedContent>
         <main className="mx-auto relative ">
           <div className="animate-none">
-          <section className=" hero border-hidden flex justify-start relative "
+          <section className=" hero border-hidden flex justify-start relative lg:h-[85vh] "
             style={{
               background: `url('/baby_crawl.jpg') center/cover no-repeat, linear-gradient(90deg,rgba(255, 255, 255, 0) 0%,rgba(96, 165, 250, 0.48) 60%, #60a5faa9 100%)`,
               backgroundBlendMode: 'multiply',
@@ -45,9 +50,9 @@ export default function Home() {
               alt="Happy baby with our formula"
               width={800}
               height={400}
-              className="milk-splash-bottom top-10 z-1 md:-top-0"
+              className="milk-splash-bottom absolute top-10 z-1 r md:-top-0 hidden md:block"
               /> 
-            <div className="relative md:w-2/3 text-left pt-12 mb-8 md:mb-0 md:ps-12 z-3">
+            <div className="relative md:w-2/3 text-left pt-12 mb-8 md:mb-0  ps-8 md:ps-12 z-3">
               <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4"><span className=' rounded-xl p-2 bg-[#f875aa] text-[#aedefc]'>Nurturing</span> Your Baby </h1>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4">with Love</h1>
             <Link href="/products">
@@ -55,7 +60,7 @@ export default function Home() {
               <Button className="bg-[#f875aa] hover:bg-[#e6648e] text-white">Shop Now</Button>
               </Link>
             </div>
-            <div className="product ">
+            <div className="product hidden md:block">
               <div className='tin-can' style={{
                 background: `url('/imf_wrapper.png') var(--left) 0, url('/tin_can.png')`,
                 backgroundSize: 'auto 100%',
@@ -135,6 +140,12 @@ export default function Home() {
                 
             }}
             />
+          <div className='absolute top-0 left-0 w-full h-full  bg-[#ffffff]'
+            style={{
+                mask: `url('/testimonial_mask2.svg') bottom/cover no-repeat`,
+                
+            }}
+            />
             <h2 className="londrina-shadow-regular relative text-2xl sm:text-3xl md:text-4xl font-bold text-center  mb-8 z-50 text-[#f875aa] ">See What Others Say</h2>
             <div className="relative h-2 w-20 mx-auto rounded-full bg-gradient-to-r from-pink-300 to-blue-300 mb-4 mt-8 z-50"></div>
 
@@ -144,14 +155,13 @@ export default function Home() {
           <section className="cta py-12 text-center">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#f875aa] mb-4">Ready to give our formula a try?</h2>
             <p className="text-lg sm:text-xl text-gray-600 mb-6">Start your baby's journey with our gentle, nurturing formula.</p>
-            <Link href="/products">
-            <Button className="w-auto bg-[#f875aa] hover:bg-[#e6648e] text-white text-lg px-8 py-3">Shop Now</Button>
-            </Link>
           </section>
         </main>
+        <StickyContactBubble/>
       </AnimatedContent>
 
     </div>
+    </>
   )
 }
 

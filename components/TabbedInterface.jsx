@@ -81,9 +81,9 @@ export default function TabbedInterface({children}) {
             className={`transition-opacity duration-300 ${
               activeTab === tab.id ? 'opacity-100' : 'opacity-0 absolute'
             }`}>
-                    <section ref={productsRef} className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 mb-16">
+                    <section ref={productsRef} className="grid grid-cols-1 gap-8 mb-16">
                       {tab.content.map((product, index) => (
-                        <HorizontalProductCard key={index} product={product} />
+                        <ProductCard key={index} product={product} imageOnLeft={ index%2 == 0 }/>
                       ))}
                     </section>
           </div>

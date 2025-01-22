@@ -8,7 +8,9 @@ export function ProductCollectionBanner() {
 
   return (
     (<div className="relative ">
-        <Image src="/BannerMom.png" alt="Mom Banner" width={1440} height={900} className=' '/>
+        <Image
+          
+        />
     </div>)
   );
 }
