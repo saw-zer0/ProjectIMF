@@ -1,27 +1,28 @@
 import React from 'react';
+import FiveStars from './FiveStars';
 
 const testimonials = [
   {
-    name: "Alice Johnson",
-    role: "CEO, TechCorp",
-    testimonial: "This product has revolutionized our workflow. It's intuitive, powerful, and a joy to use.",
+    name: "Ashish Acharya",
+    rating: "5",
+    testimonial: "I\’ve been using IMF Premium 1 for my baby for the past few months and am thrilled with the results! This infant milk formula has been a game-changer for us. The nutritional content is outstanding, providing everything my baby needs...",
     avatarSrc: "/placeholder.svg?height=50&width=50"
   },
   {
-    name: "Bob Smith",
-    role: "Designer, CreativeCo",
-    testimonial: "I've tried many similar tools, but this one stands out. It's become an essential part of my design process.",
+    name: "Binod Nepal",
+    rating: "5",
+    testimonial: " IMFLIFE\’s milk supplement has been amazing for my baby\’s growth and health. It\’s high-quality, safe, and effective. Great customer service too! Highly recommend for infant nutrition. #IMFLIFE #InfantNutrition #QualityCare",
     avatarSrc: "/placeholder.svg?height=50&width=50"
   },
   {
-    name: "Carol Davis",
-    role: "Marketing Manager, BrandX",
-    testimonial: "The analytics features are top-notch. It's helped us make data-driven decisions and improve our campaigns.",
+    name: "Deepa Shah",
+    rating: "4",
+    testimonial: "Good company of infant milk formula! My baby loves it and is growing healthy and strong. The ingredients are top-notch, and I feel confident knowing I'm giving my child the best nutrition available. Highly recommend to all parents!",
     avatarSrc: "/placeholder.svg?height=50&width=50"
   }
 ];
 
-const TestimonialCard = ({ name, role, testimonial, avatarSrc }) => (
+const TestimonialCard = ({ name, rating, testimonial, avatarSrc }) => (
   <div style={styles.card}>
     <blockquote>
       <p style={styles.testimonial}>"{testimonial}"</p>
@@ -29,7 +30,8 @@ const TestimonialCard = ({ name, role, testimonial, avatarSrc }) => (
         
         <div style={styles.userInfo}>
           <div style={styles.name}>{name}</div>
-          <div style={styles.role}>{role}</div>
+          <FiveStars rating={rating}/>
+
         </div>
       </footer>
     </blockquote>
