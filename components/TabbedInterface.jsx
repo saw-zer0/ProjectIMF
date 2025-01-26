@@ -18,11 +18,12 @@ const tabs = [
     { name: "IMF 2", image: "/IMF_4.png" },
   ] },
   { id: 'tab3', label: 'Child', content: [
-    { name: "IMF Junior", image: "/tin_can.png",  },
+    { name: "IMF Junior", description: "Chocolate Flavour", image: "/IMF_choco.png",  },
+    { name: "IMF Junior", description: "Vanilla Flavour", image: "/IMF_vanilla.png",  },
    
   ] },
   { id: 'tab4', label: 'Maternal', content: [
-    { name: "IMF MOM", image: "/tin_can.png",  }
+    { name: "IMF MOM", image: "/IMF_mom.png",  }
   ]},
 ]
 

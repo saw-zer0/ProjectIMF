@@ -57,7 +57,7 @@ export default function CertificationSlider() {
   return (
     <div className="relative max-w-full mx-auto p-4 ">
       <h2 className="text-3xl font-bold text-center mb-6 text-gray-800">Certifications</h2>
-      <p className="text-lg sm:text-xl text-gray-600 mb-6">
+      <p className="text-center text-lg sm:text-xl text-gray-600 mb-6">
               IMF life sciences manufacturing facility is a certified company with the following certifications.
             </p>
       <div ref={sliderRef} className="flex overflow-hidden">

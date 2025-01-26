@@ -16,6 +16,9 @@ import Carousel from '@/components/Carousel'
 import TestimonialSection from '@/components/TestimonialCard'
 import StickyContactBubble from '@/components/StickyContactBubble'
 import Footer from '@/components/Footer'
+import HeroCarousel from '@/components/HeroCarousel'
+import CertificationSlider from '@/components/HorizontalSlider'
+import FloatingImage from '@/components/FloatingImage'
 
 
 
@@ -27,40 +30,27 @@ export default function Home() {
 
       <AnimatedContent>
         <main className="mx-auto relative ">
-          <div className="animate-none">
+          <div className=" relative animate-none">
           <section className=" hero border-hidden flex justify-start relative lg:h-[85vh] "
             style={{
-              background: `url('/baby_crawl.jpg') center/cover no-repeat, linear-gradient(90deg,rgba(255, 255, 255, 0) 0%,rgba(96, 165, 250, 0.48) 60%, #60a5faa9 100%)`,
+              // background: `url('/baby_crawl.jpg') center/cover no-repeat, linear-gradient(90deg,rgba(255, 255, 255, 0) 0%,rgba(96, 165, 250, 0.48) 60%, #60a5faa9 100%)`,
+              background: `linear-gradient(90deg,rgba(255, 255, 255, 0) 0%,rgba(96, 165, 250, 0.48) 80%, #60a5fa 100%)`
+              ,
               backgroundBlendMode: 'multiply',
               mask: `url('/HeroWave.svg') bottom/cover no-repeat, linear-gradient(#000 0 0)`,
               maskComposite: 'exclude',
               borderBottom: '0px solid #000',
             }}
             >
-              {/* <div className="absolute top-0 left-0 w-full h-full "
-              style={{
-                width: '100%',
-                height: '100%',
-                background: `url('/baby_crawl.svg') center/cover no-repeat`,
-                zIndex: 100,
-              }}
-              /> */}
-              <Image
+              {/* <Image
               src="/milk_fall.png"
               alt="Happy baby with our formula"
               width={800}
               height={400}
               className="milk-splash-bottom absolute top-10 z-1 r md:-top-0 hidden md:block"
-              /> 
-            <div className="relative md:w-2/3 text-left pt-12 mb-8 md:mb-0  ps-8 md:ps-12 z-3">
-              <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4"><span className=' rounded-xl p-2 bg-[#f875aa] text-[#aedefc]'>Nurturing</span> Your Baby </h1>
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#3d3d3d] leading-10 mb-4">with Love</h1>
-            <Link href="/products">
-              
-              <Button className="bg-[#f875aa] hover:bg-[#e6648e] text-white">Shop Now</Button>
-              </Link>
-            </div>
-            <div className="product hidden md:block">
+              />  */}
+
+            {/* <div className="product hidden md:block">
               <div className='tin-can' style={{
                 background: `url('/imf_wrapper.png') var(--left) 0, url('/tin_can.png')`,
                 backgroundSize: 'auto 100%',
@@ -69,11 +59,14 @@ export default function Home() {
                 maskSize: 'auto 100%',
               }}>
                 </div>
-            </div>
-            <div className="absolute bottom-0 left-0 w-full h-6  bg-[#ffffff] z-[100]"/>
+            </div> */}
+            {/* <div className="absolute bottom-0 left-0 w-full h-6  bg-[#ffffff] z-[100]"/> */}
+            <HeroCarousel/>
           </section>
 
-          <section className="relative text-white  md:px-12 lg:px-24 -mt-1 bg-baby-pink z-50">
+          <Image src={"/IMF_3.png"} alt="Right image" width={150} height={200} className="absolute md:hidden top-[40vh] end-10 z-50" />
+
+          <section className="relative text-white  md:px-12 lg:px-24 -mt-1 bg-baby-pink z-40">
             <AboutUs />
           </section>
           </div>
@@ -152,6 +145,8 @@ export default function Home() {
               <TestimonialSection/>
           </section>
 
+          <CertificationSlider/>
+
           <section className="cta py-12 text-center">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#f875aa] mb-4">Ready to give our formula a try?</h2>
             <p className="text-lg sm:text-xl text-gray-600 mb-6">Start your baby's journey with our gentle, nurturing formula.</p>
@@ -161,6 +156,7 @@ export default function Home() {
       </AnimatedContent>
 
     </div>
+
     </>
   )
 }

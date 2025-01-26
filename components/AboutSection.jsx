@@ -3,10 +3,12 @@
 import Image from 'next/image'
 import { Button } from "@/components/ui/button"
 import BackgroundBlobs from '@/components/BackgroundBlobs'
+import FloatingImage from './FloatingImage'
+import Link from 'next/link'
 
 export default function AboutUs() {
   return (
-    <>
+    <div className='relative'>
     <BackgroundBlobs />
     <div className=" max-w-screen-xl relative container mx-auto  lg:mt-0 px-4 py-4 overflow-hidden	 backdrop-blur-lg">
       <h2 className="londrina-shadow-regular text-center text-3xl font-bold  text-[#f875aa] mt-4">About IMF</h2>
@@ -30,18 +32,22 @@ export default function AboutUs() {
               />
           
         </div>
-        <div className="w-full md:w-1/2 py-24">
+        <div className="w-full md:w-1/2 py-8 md:py-24">
           <p className="text-gray-800 font-medium mb-6 ">
             We are a passionate team dedicated to creating innovative solutions that make a difference. 
             Our mission is to empower businesses and individuals with cutting-edge technology and 
             exceptional service. With years of experience and a commitment to excellence, we strive 
             to exceed expectations and deliver results that matter.
           </p>
+          <Link href="/about">
           <Button className="w-auto bg-[#f875aa] hover:bg-[#e6648e] text-white text-lg px-8 py-3">Learn More</Button>
+          </Link>
         </div>
       </div>
     </div>
-    </>
+    <FloatingImage src="/HeroImg1" alt="Baby bottle" />
+    
+    </div>
   )
 }
 

@@ -9,13 +9,13 @@ import { Button } from '@/components/ui/button'
 const products = [
   {
     id: 1,
-    name: "IMF Premium 3",
+    name: "IMF Premium LBW",
     image: "/IMF_1.png",
     color: "#007bb6"
   },
   {
     id: 2,
-    name: "IMF Premium 2",
+    name: "IMF Premium 3",
     image: "/IMF_2.png",
     color: "#c930b4"
   },
@@ -33,21 +33,33 @@ const products = [
   },
   {
     id: 5,
-    name: "IMF Premium LBW",
+    name: "IMF Premium 1 200",
     image: "/IMF_5.png",
     color: "#31d9d9"
   },
   {
     id: 6,
-    name: "IMF Premium LF",
+    name: "IMF Premium 2",
     image: "/IMF_6.png",
     color: "#4b8c48"
   },
   {
     id: 7,
-    name: "IMF Premium LBW",
-    image: "/tin_can.png",
-    color: "#2196F3"
+    name: "IMF MOM",
+    image: "/IMF_mom.png",
+    color: "#c71820"
+  },
+  {
+    id: 8,
+    name: "IMF Junior Chocolate",
+    image: "/IMF_choco.png",
+    color: "#241b19"
+  },
+  {
+    id: 9,
+    name: "IMF Junior Vanilla",
+    image: "/IMF_vanilla.png",
+    color: "#eaa919"
   }
 ]
 
@@ -68,9 +80,9 @@ export default function ProductCarousel({className}) {
         let position = index - activeIndex
         
         // Calculate x position with equal spacing
-        if (position < -3) {
+        if (position < -4) {
           position += products.length
-        }else if (position > 3) {
+        }else if (position > 4) {
           position -= products.length
         }
         const x = position * spacing
@@ -79,7 +91,7 @@ export default function ProductCarousel({className}) {
         const z = Math.abs(position) * -200
         
         // Calculate rotation for arc effect
-        const rotation = position * 12
+        const rotation = position * 10
         
         gsap.to(item, {
           x: x,

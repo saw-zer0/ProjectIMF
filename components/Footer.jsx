@@ -164,7 +164,7 @@ const Footer = ({className}) => {
                 <ul className="space-y-2">
                   <li>
                     <a
-                      href="#"
+                      href="/about"
                       className="hover:bg-gradient-to-r hover:from-[#e6648e] hover:to-[#e87fa0] hover:bg-clip-text hover:text-transparent transition-all"
                     >
                       About Us
@@ -172,7 +172,7 @@ const Footer = ({className}) => {
                   </li>
                   <li>
                     <a
-                      href="#"
+                      href="/products"
                       className="hover:bg-gradient-to-r hover:from-[#e6648e] hover:to-[#e87fa0] hover:bg-clip-text hover:text-transparent transition-all"
                     >
                       All Products
@@ -180,7 +180,7 @@ const Footer = ({className}) => {
                   </li>
                   <li>
                     <a
-                      href="#"
+                      href="/blogs"
                       className="hover:bg-gradient-to-r hover:from-[#e6648e] hover:to-[#e87fa0] hover:bg-clip-text hover:text-transparent transition-all"
                     >
                       Blogs
@@ -250,18 +250,18 @@ const Footer = ({className}) => {
           </div>
 
           {/* Social Icons with gradient backgrounds */}
-          <div ref={socialRef} className="flex justify-center gap-4 mt-12 pt-8 border-t border-white/20">
-            <a href="#" className="group">
+          <div ref={socialRef} className="flex justify-center gap-4 mt-8 py-4 border-t border-white/20">
+            <a href="https://www.facebook.com/IMFlifesciences/" className="group">
               <div className="bg-gradient-to-r from-[#e6648e] to-[#e87fa0] p-3 rounded-full transition-transform transform hover:scale-110">
                 <Facebook className="h-6 w-6 text-white" />
               </div>
             </a>
-            <a href="#" className="group">
+            <a href="https://www.instagram.com/imflifesciences" className="group">
               <div className="bg-gradient-to-r from-[#e6648e] to-[#e87fa0] p-3 rounded-full transition-transform transform hover:scale-110">
                 <Instagram className="h-6 w-6 text-white" />
               </div>
             </a>
-            <a href="#" className="group">
+            <a href="https://www.linkedin.com/" className="group">
               <div className="bg-gradient-to-r from-[#e6648e] to-[#e87fa0] p-3 rounded-full transition-transform transform hover:scale-110">
                 <Linkedin className="h-6 w-6 text-white" />
               </div>

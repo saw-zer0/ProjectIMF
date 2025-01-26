@@ -13,8 +13,7 @@ export default function AboutPage() {
           <section className="banner mb-16">
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#f875aa] mb-6 text-center">About IMF</h1>
             <p className="text-lg sm:text-xl text-gray-600 mb-8 text-center max-w-3xl mx-auto">
-              At IMF, we're dedicated to providing the best nutrition for your little ones. Our journey began with a simple mission: to create baby formula that's as close to nature as possible.
-            </p>
+            Our mission is to offer high-quality, scientifically-supported nutrition that helps individuals live healthier and more fulfilling lives. With a strong commitment to quality and research, IMF Life Sciences leads the way in nutritional science, ensuring that each product reflects our dedication to excellence.            </p>
           </section>
 
           <section className="our-story mb-16 bg-[#ffdfdf] rounded-lg p-8">
@@ -22,8 +21,19 @@ export default function AboutPage() {
               <div className="md:w-1/2 mb-8 md:mb-0 md:pr-8">
                 <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#f875aa] mb-4">Story Of IMF</h2>
                 <p className="text-gray-600 mb-4">
-                  Founded by parents who understand the importance of quality nutrition, IMF was born out of love and a commitment to excellence. We've partnered with leading nutritionists and pediatricians to develop formulas that support your baby's growth and development.
-                </p>
+                IMF Life Sciences, our main goal is to improve people's lives through innovative solutions in the field of life sciences. We're a leading company that specializes in creating exceptional products, including formula milk, Pediatric nutrition and maternal nutrition.
+    <br/>
+    <br/>
+What makes us unique is our strong focus on the well-being of mothers and families. We recognize the crucial role nutrition plays in shaping a healthy future, and our range of products is carefully formulated to support every stage of life.
+<br/>
+<br/>
+IMF Life Sciences is powered by a team of experts devoted to pushing the boundaries of innovation. Our scientists, nutritionists, and researchers work together tirelessly to create products that not only meet but surpass the highest standards of quality and effectiveness.
+<br/>
+<br/>
+As a socially responsible company, we take pride in our sustainable practices, making sure our products contribute not only to personal health but also to the well-being of our planet. Transparency, integrity, and a passion for advancing health sciences are the core values that define our company, making IMF Life Sciences your trusted partner on the journey to a healthier, happier life.
+<br/>
+<br/>
+Join us as we continue to lead advancements in life sciences, dedicated to creating a world where well-being is a top priority. IMF Life Sciences – Nourishing Lives, Enriching Futures.                </p>
                 <p className="text-gray-600">
                   Our team is passionate about creating products that give parents peace of mind and babies the best start in life.
                 </p>
