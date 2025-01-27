@@ -11,7 +11,7 @@ export default function AboutPage() {
       <AnimatedContent>
         <main className=" mx-auto  sm:px-6  py-12">
           <section className="bg-white banner mb-16 ">
-            <div className="container mx-auto bg-[url('/about_powder.jpg')] bg-cover bg-right md:bg-left md:bg-contain bg-no-repeat py-8">
+            <div className="container mx-auto bg-[url('/about_powder.jpg')] bg-contain bg-center md:bg-left md:bg-contain bg-no-repeat py-8">
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#f875aa] mb-6 text-center">About IMF</h1>
             <p className="text-lg sm:text-xl text-gray-600 mb-8 text-center max-w-3xl mx-auto">
             Our mission is to offer high-quality, scientifically-supported nutrition that helps individuals live healthier and more fulfilling lives. With a strong commitment to quality and research, IMF Life Sciences leads the way in nutritional science, ensuring that each product reflects our dedication to excellence.            </p>
