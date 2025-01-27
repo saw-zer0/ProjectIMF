@@ -25,7 +25,7 @@ export default function ProductCard({ product, imageOnLeft }) {
       />
       <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/30 z-10" />
       <div className="relative z-20 flex flex-col md:flex-row items-center p-6 h-full">
-        <div className={`flex-1 text-white text-center ${imageOnLeft ? "md:order-last md:text-right" : ""} p-8 md:p-12 `}>
+        <div className={`flex-1 text-white text-center ${imageOnLeft ? "md:order-last " : ""} p-8 md:p-12 `}>
           <h2 className="text-2xl font-bold mb-2">{product.name}</h2>
           <p className="mb-4">{product.label}</p>
           <div className="md:hidden">

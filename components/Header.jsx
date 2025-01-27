@@ -29,7 +29,7 @@ export default function Header() {
   ]
 
   return (
-    <header className="py-2 md:py-1 px-4 lg:container">
+    <header className="py-2 md:py-1 px-4 lg:container fixed top-0 left-0 right-0 z-50 bg-white bg-opacity-70 shadow-md backdrop-blur-lg">
       <div className="mx-auto flex justify-between items-center ">
         <Link href="/" >
         <Image src="/logo.png" alt="IMF logo" width={80} height={34} />
