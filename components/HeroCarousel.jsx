@@ -76,7 +76,7 @@ export default function Carousel() {
         <div className="relative w-full lg:w-2/3 text-left pt-12 mb-8 md:mb-0 ps-2 md:ps-12 z-3">
               <h1 className="text-2xl sm:text-3xl lg:text-3xl xl:4xl font-bold text-[#1e1e1e] leading-10 mb-4"><span className=' rounded-xl p-[6px] bg-[#f875aa] text-[#fdfdfd] '>Nurturing</span> Your Baby <br className="hidden lg:block"/> with Love</h1>
             <Link href="/products">
-              <Button className="bg-[#f875aa] hover:bg-[#e6648e] text-white">Shop Now</Button>
+              <Button className="bg-[#f875aa] hover:bg-[#e6648e] text-white">Learn More</Button>
             </Link>
         </div>
         </div>
