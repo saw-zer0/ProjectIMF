@@ -31,7 +31,7 @@ export default function Home() {
       <AnimatedContent>
         <main className="mx-auto relative ">
           <div className=" relative animate-none">
-          <section className=" hero border-hidden flex justify-start relative lg:h-[85vh] "
+          <section className=" hero border-hidden flex justify-start relative lg:h-[100vh] "
             style={{
               // background: `url('/baby_crawl.jpg') center/cover no-repeat, linear-gradient(90deg,rgba(255, 255, 255, 0) 0%,rgba(96, 165, 250, 0.48) 60%, #60a5faa9 100%)`,
               background: `linear-gradient(90deg,rgba(255, 255, 255, 0) 0%,rgba(96, 165, 250, 0.48) 80%, #60a5fa 100%)`

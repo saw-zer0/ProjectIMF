@@ -18,17 +18,25 @@ export default function AboutUs() {
         <div className="relative h-min"
           
         >
-              <Image
-                src="/about_img.jpg"
+              {/* <Image
+                src="/aboutImage2.jpg"
                 alt="About Us"
-                width={500}
-                height={500}
+                width={900}
+                height={900}
                 className="-mt-8"
                 style={{
                   mask: `url('/about_blob.svg')`,
-                  maskSize: 'cover',
+                  maskSize: 'contain',
                   maskRepeat: 'no-repeat'
                 }}
+              /> */}
+              <Image
+                src="/aboutImage2.png"
+                alt="About Us"
+                width={400}
+                height={400}
+                className="-mt-8"
+                
               />
           
         </div>

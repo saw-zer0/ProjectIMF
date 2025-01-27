@@ -152,7 +152,7 @@ export default function ProductCarousel({className}) {
       {/* Carousel Container */}
       <div 
         ref={containerRef}
-        className={"relative min-h-[300px] h-[60vh] w-full preserve-3d"+" " + className}
+        className={"relative min-h-[400px] h-[75vh] w-full preserve-3d"+" " + className}
         style={{ perspective: "1000px" }}
       >
         {products.map((product, index) => (

@@ -60,9 +60,9 @@ export default function Carousel() {
     <>
         <div className="absolute inset-0 h-full w-full lg:w-2/3 xl:m-auto">
         <img
-          src={"/about_image.png"}
+          src={"/About_img.png"}
           alt="Left image"
-          className="relative h-full left-0 object-cover md:object-contain "
+          className="relative h-full left-0 object-cover lg:object-contain "
           
         />
         <div className="absolute inset-0 h-full w-[100%] "

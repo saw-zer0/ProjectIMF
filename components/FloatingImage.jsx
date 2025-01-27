@@ -16,11 +16,11 @@ const FloatingSquares = ({ width = 800, height = 600 }) => {
     const squares = Array.from({ length: 5 }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      size: Math.random() * 20 + 10,
-      dx: (Math.random() - 0.5) * 2,
-      dy: (Math.random() - 0.5) * 2,
+      size: Math.random() * 5 + 10,
+      dx: (Math.random() - 0.5) * 1,
+      dy: (Math.random() - 0.5) * 1,
       rotation: 0,
-      rotationSpeed: (Math.random() - 0.5) * 0.1,
+      rotationSpeed: (Math.random() - 0.2) * 0.1,
       color: `hsl(${Math.random() * 360}, 70%, 50%)`,
     }))
 

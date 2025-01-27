@@ -93,6 +93,7 @@ const Footer = ({className}) => {
     setTimeout(() => setSubmitMessage(""), 3000)
   }
 
+  const year = new Date().getFullYear()
   return (
     <footer className={isContactPage? "hidden" : "block" + " relative mt-32 z-25 " }>
       {/* Wave SVG with gradient */}
@@ -143,13 +144,15 @@ const Footer = ({className}) => {
                     onChange={(e) => setMessage(e.target.value)}
                     required
                   />
-                  <Button
+                  <Button 
+                  variant="outline"
                     type="submit"
-                    className="bg-gradient-to-r from-[#e6648e] to-[#e87fa0] hover:from-[#e87fa0] hover:to-[#e6648e] text-white transition-all duration-300"
                     disabled={isSubmitting}
-                  >
-                    {isSubmitting ? "Submitting..." : "Join now"}
-                  </Button>
+                    className="block mx-auto bg-gradient-to-r from-[#f875aa] to-[#aedefc] text-white hover:from-[#e6648e] hover:to-[#9cc7e5] " 
+
+                   >
+                    Submit</Button>
+
                   {submitMessage && <p className="text-white text-sm mt-2">{submitMessage}</p>}
                 </form>
               </div>
@@ -269,6 +272,10 @@ const Footer = ({className}) => {
           </div>
         </div>
       </div>
+        <div className="container mx-auto py-2 text-center text-sm">
+          <p>© {year} IMF. All rights reserved.</p>
+        </div>
+
     </footer>
   )
 }
