@@ -29,7 +29,7 @@ export default function Header() {
   ]
 
   return (
-    <header className="bg-[#fff6f6] py-2 md:py-1 px-4 lg:container">
+    <header className="py-2 md:py-1 px-4 lg:container">
       <div className="mx-auto flex justify-between items-center ">
         <Link href="/" >
         <Image src="/logo.png" alt="IMF logo" width={80} height={34} />
@@ -43,8 +43,8 @@ export default function Header() {
                   text-[#f875aa] font-bold px-4 py-2 rounded-lg transition-all duration-300 ease-in-out
                   ${
                     hovered === item.label
-                      ? "bg-slate-600 bg-opacity-20 backdrop-blur-lg"
-                      : "hover:bg-slate-400 hover:bg-opacity-90 hover:backdrop-blur-lg"
+                      ? "bg-sky-400 bg-opacity-20 backdrop-blur-lg"
+                      : "hover:bg-stone-400 hover:bg-opacity-40 hover:backdrop-blur-lg"
                   }
                 `}
                 onMouseEnter={() => setHovered(item.label)}

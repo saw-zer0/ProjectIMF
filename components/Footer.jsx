@@ -160,7 +160,7 @@ const Footer = ({className}) => {
 
             {/* Content Columns with subtle gradient backgrounds */}
             <div ref={contentRef} className="grid grid-cols-1 md:grid-cols-2">
-              <div className="text-white ">
+              <div className="text-white mb-4">
                 <h3 className="text-xl font-semibold mb-4 bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent">
                   Services
                 </h3>
@@ -224,7 +224,7 @@ const Footer = ({className}) => {
                 </ul>
               </div>
 
-              <div className="text-white mt-8">
+              <div className="text-white mt-4">
                 <h3 className="text-xl font-semibold mb-4 bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent">
                   For any queries
                 </h3>
