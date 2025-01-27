@@ -11,6 +11,9 @@ const carouselData = [
   },
   {
     rightImage: "/IMF_6.png",
+  },
+  {
+    rightImage: "/IMF_2.png",
   }
 
 ]
