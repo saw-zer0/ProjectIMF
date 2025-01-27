@@ -18,6 +18,8 @@ import Image from 'next/image'
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false)
+  const [hovered, setHovered] = useState(null)
+
 
   const menuItems = [
     { href: "/", label: "Home" },
@@ -28,15 +30,25 @@ export default function Header() {
 
   return (
     <header className="bg-[#fff6f6] py-2 md:py-1 px-4 lg:container">
-      <div className="mx-auto flex justify-between items-center">
+      <div className="mx-auto flex justify-between items-center ">
         <Link href="/" >
         <Image src="/logo.png" alt="IMF logo" width={80} height={34} />
         </Link>
         <nav className="hidden md:block">
           <ul className="flex justify-center space-x-6">
             {menuItems.map((item, index) => (
-              <li key={index}>
-                <Link href={item.href} className="text-[#f875aa] hover:text-[#e6648e]">
+              <li key={index} className='border-b-1 transition-all duration-300'>
+                <Link href={item.href} 
+                className={`
+                  text-[#f875aa] font-bold px-4 py-2 rounded-lg transition-all duration-300 ease-in-out
+                  ${
+                    hovered === item.label
+                      ? "bg-slate-600 bg-opacity-20 backdrop-blur-lg"
+                      : "hover:bg-slate-400 hover:bg-opacity-90 hover:backdrop-blur-lg"
+                  }
+                `}
+                onMouseEnter={() => setHovered(item.label)}
+                onMouseLeave={() => setHovered(0)} >
                   {item.label}
                 </Link>
               </li>
