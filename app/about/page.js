@@ -52,7 +52,7 @@ Join us as we continue to lead advancements in life sciences, dedicated to creat
             </div>
           </section>
 
-          <section className="our-values mb-16">
+          <section className=" container our-values mb-16">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#f875aa] mb-6 text-center">Our Values</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
               {[

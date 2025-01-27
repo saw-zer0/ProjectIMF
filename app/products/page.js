@@ -35,7 +35,7 @@ export default function ProductPage() {
             Discover our range of carefully crafted formulas, designed to support your baby's growth and development at every stage.
           </p>
         </section>
-        <ProductCarousel className="h-[50vh]"/>
+        <ProductCarousel className="md:min-h-[600px] h-[50vh]"/>
 
         <TabbedInterface />
 

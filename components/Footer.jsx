@@ -6,6 +6,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { Button } from "@/components/ui/button"
 import { Facebook, Instagram, Linkedin, MapPin, Phone, Mail } from "lucide-react"
 import { usePathname } from "next/navigation"
+import Image from "next/image"
 
 const Footer = ({className}) => {
   const pathname = usePathname()
@@ -97,14 +98,15 @@ const Footer = ({className}) => {
   return (
     <footer className={isContactPage? "hidden" : "block" + " relative mt-32 z-25 " }>
       {/* Wave SVG with gradient */}
-      <div className="absolute top-0 left-0 w-full overflow-hidden leading-[0] transform translate-y-[-95%]">
+      <div className="absolute top-0 left-0 w-full overflow-hidden leading-[0] transform translate-y-[-97%]">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-  <path fill="#60a5fa" fill-opacity="1" d="M0,192L60,208C120,224,240,256,360,266.7C480,277,600,267,720,245.3C840,224,960,192,1080,181.3C1200,171,1320,181,1380,186.7L1440,192L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path>
-</svg>
+        <path fill="#60a5fa" fill-opacity="1" d="M0,192L60,208C120,224,240,256,360,266.7C480,277,600,267,720,245.3C840,224,960,192,1080,181.3C1200,171,1320,181,1380,186.7L1440,192L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path>
+      </svg>
 
       </div>
 
       <div className="bg-[#60a5fa]">
+          <Image src="/logo.png" alt="IMF Logo" width={150} height={150} className="mx-auto py-3" />
         <div className=" mx-auto container">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Form Section with radial gradient background */}
