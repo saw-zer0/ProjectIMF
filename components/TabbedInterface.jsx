@@ -55,8 +55,8 @@ const tabs = [
     id: "tab7",
     label: "Baby Food",
     content: [
-      { name: "IMF Junior", description: "Chocolate Flavour", image: "/IMF_choco.png" },
-      { name: "IMF Junior", description: "Vanilla Flavour", image: "/IMF_vanilla.png" },
+      { name: "IMF Junior", description: "", image: "/IMF_choco.png" },
+      { name: "IMF Junior", description: "", image: "/IMF_vanilla.png" },
     ],
   },
 ]
@@ -94,15 +94,15 @@ export default function TabbedInterface({children}) {
         ease: "sine.inOut",
       })
 
-      if (productsRef.current) {
-        gsap.from(productsRef.current.children, {
-          opacity: 0,
-          y: 20,
-          stagger: 0.1,
-          duration: 0.5,
-          ease: "power2.out",
-        })
-      }
+      // if (productsRef) {
+      //   gsap.from(productsRef.current.children, {
+      //     opacity: 0,
+      //     y: 20,
+      //     stagger: 0.1,
+      //     duration: 0.5,
+      //     ease: "power2.out",
+      //   })
+      // }
     }
 
     if (dropdownRef.current) {
@@ -193,7 +193,7 @@ export default function TabbedInterface({children}) {
         {tabs.map((tab) => (
           <div
             key={tab.id}
-            className={`transition-opacity duration-300 ${activeTab === tab.id ? "opacity-100" : "opacity-0 hidden"}`}
+            className={`${activeTab === tab.id ? "" : "hidden"}`}
           >
             <div ref={productsRef} className="grid grid-cols-1 gap-8">
               {tab.content.map((product, index) => (
