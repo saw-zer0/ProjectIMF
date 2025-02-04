@@ -12,43 +12,44 @@ const tabs = [
     content: [
       { name: "IMF 1 200g", image: "/IMF_5.png" },
       { name: "IMF 1 400g", image: "/IMF_3.png" },
-      { name: "IMF 2", image: "/IMF_6.png" },
     ],
   },
   {
     id: "tab2",
     label: "Follow Up",
     content: [
-      { name: "IMF 1 200g", image: "/IMF_1.png" },
-      { name: "IMF 1 400g", image: "/IMF_2.png" },
-      { name: "IMF 2", image: "/IMF_4.png" },
+      { name: "IMF 2", image: "/IMF_6.png" },
+      { name: "IMF 3", image: "/IMF_2.png" },
     ],
   },
   {
     id: "tab3",
     label: "Low Birth Weight",
     content: [
-      { name: "IMF Junior", description: "Chocolate Flavour", image: "/IMF_choco.png" },
-      { name: "IMF Junior", description: "Vanilla Flavour", image: "/IMF_vanilla.png" },
+      { name: "IMF LBW", image: "/IMF_1.png" },
     ],
   },
   {
     id: "tab4",
     label: "Lactose Free",
-    content: [{ name: "IMF MOM", image: "/IMF_mom.png" }],
+    content: [
+      { name: "IMF LF", image: "/IMF_4.png" },
+    ],
   },
   {
     id: "tab5",
     label: "Wellness",
     content: [
-      { name: "IMF Junior", description: "Chocolate Flavour", image: "/IMF_choco.png" },
-      { name: "IMF Junior", description: "Vanilla Flavour", image: "/IMF_vanilla.png" },
+      { name: "IMF MOM", image: "/IMF_mom.png" },
     ],
   },
   {
     id: "tab6",
     label: "Special Medicinal Use",
-    content: [{ name: "IMF MOM", image: "/IMF_mom.png" }],
+    content: [
+      { name: "IMF Lacto D", description: "Chocolate Flavour", image: "/IMF_choco.png" },
+      { name: "IMF Lacto GG", description: "Vanilla Flavour", image: "/IMF_vanilla.png" },
+    ],
   },
   {
     id: "tab7",
