@@ -2,66 +2,187 @@
 
 import { useState, useRef, useLayoutEffect } from "react"
 import { gsap } from "gsap"
-import ProductCard from './ProductCard';
+import ProductCard from "./ProductCard"
 import { ChevronDown } from "lucide-react"
+import IMFJunior from "./IMFJunior"
 
 const tabs = [
   {
     id: "tab1",
     label: "Infant",
     content: [
-      { name: "IMF 1 200g", image: "/IMF_5.png" },
-      { name: "IMF 1 400g", image: "/IMF_3.png" },
+      {
+        name: "IMF PREMIUM 1",
+        shortDescription: "Infant milk formula for newborns and infants up to 6 months.",
+        image: "/IMF_5.png",
+        fullDescription:
+          "IMF PREMIUM infant milk formula with a balanced composition for new-born babies and infants from the first day up until 6 months of life.",
+        ageRange: "0-6 months",
+        variants: ["200g", "400g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
+      {
+        name: "IMF PREMIUM 1",
+        shortDescription: "Infant milk formula for newborns and infants up to 6 months.",
+        image: "/IMF_3.png",
+        fullDescription:
+          "IMF PREMIUM infant milk formula with a balanced composition for new-born babies and infants from the first day up until 6 months of life.",
+        ageRange: "0-6 months",
+        variants: ["200g", "400g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
     ],
   },
   {
     id: "tab2",
     label: "Follow Up",
     content: [
-      { name: "IMF 2", image: "/IMF_6.png" },
-      { name: "IMF 3", image: "/IMF_2.png" },
+      {
+        name: "IMF PREMIUM 2",
+        shortDescription: "Follow-up formula for infants from 6 to 12 months.",
+        image: "/IMF_6.png",
+        fullDescription: "Follow-up formula for infants from 6 to 12 months.",
+        ageRange: "6-12 months",
+        variants: ["400g", "800g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
+      {
+        name: "IMF PREMIUM 3",
+        shortDescription: "Follow-up formula for children from 12 to 24 months.",
+        image: "/IMF_2.png",
+        fullDescription: "Follow-up formula for children from 12 to 24 months.",
+        ageRange: "12-24 months",
+        variants: ["400g", "800g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
     ],
   },
   {
     id: "tab3",
     label: "Low Birth Weight",
     content: [
-      { name: "IMF LBW", image: "/IMF_1.png" },
+      {
+        name: "IMF PREMIUM LBW",
+        shortDescription: "Formula for premature or low birth weight infants.",
+        image: "/IMF_1.png",
+        fullDescription: "Formula for premature or low birth weight infants.",
+        ageRange: "0-12 months",
+        variants: ["400g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
     ],
   },
   {
     id: "tab4",
     label: "Lactose Free",
     content: [
-      { name: "IMF LF", image: "/IMF_4.png" },
+      {
+        name: "IMF PREMIUM LF",
+        shortDescription: "Lactose and sucrose free formula for infants with intolerances.",
+        image: "/IMF_4.png",
+        fullDescription: "Lactose and sucrose free formula for infants with intolerances.",
+        ageRange: "0-12 months",
+        variants: ["400g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
     ],
   },
   {
     id: "tab5",
     label: "Wellness",
     content: [
-      { name: "IMF MOM", image: "/IMF_mom.png" },
+      {
+        name: "IMF MOM",
+        shortDescription: "Nutritional supplement for mothers.",
+        image: "/IMF_mom.png",
+        fullDescription: "Nutritional supplement for mothers.",
+        ageRange: "Adults",
+        variants: ["30 sachets"],
+        preparation: "Mix one sachet with 200ml of water or milk.",
+        storage: "Store in cool, dry conditions away from direct heat.",
+      },
     ],
   },
   {
     id: "tab6",
     label: "Special Medicinal Use",
     content: [
-      { name: "IMF Lacto D", description: "Chocolate Flavour", image: "/IMF_choco.png" },
-      { name: "IMF Lacto GG", description: "Vanilla Flavour", image: "/IMF_vanilla.png" },
+      {
+        name: "IMF Lacto D",
+        shortDescription: "Special formula for medicinal use - Chocolate Flavour",
+        image: "/IMF_choco.png",
+        fullDescription: "Special formula for medicinal use - Chocolate Flavour",
+        ageRange: "0-12 months",
+        variants: ["400g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
+      {
+        name: "IMF Lacto GG",
+        shortDescription: "Special formula for medicinal use - Vanilla Flavour",
+        image: "/IMF_vanilla.png",
+        fullDescription: "Special formula for medicinal use - Vanilla Flavour",
+        ageRange: "0-12 months",
+        variants: ["400g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
     ],
   },
   {
     id: "tab7",
     label: "Baby Food",
     content: [
-      { name: "IMF Junior", description: "", image: "/IMF_choco.png" },
-      { name: "IMF Junior", description: "", image: "/IMF_vanilla.png" },
+      {
+        name: "IMF JUNIOR",
+        shortDescription: "Nutritional supplement for children aged 2 to 12 years - Chocolate Flavour",
+        image: "/IMF_choco.png",
+        fullDescription: "Nutritional supplement for children aged 2 to 12 years - Chocolate Flavour",
+        ageRange: "2-12 years",
+        variants: ["500g"],
+        preparation: "Mix with water or milk as per instructions on the packaging.",
+        storage: "Store in cool, dry conditions away from direct heat. Use within 4 weeks of opening.",
+        component: <IMFJunior />,
+      },
+      {
+        name: "IMF JUNIOR",
+        shortDescription: "Nutritional supplement for children aged 2 to 12 years - Vanilla Flavour",
+        image: "/IMF_vanilla.png",
+        fullDescription: "Nutritional supplement for children aged 2 to 12 years - Vanilla Flavour",
+        ageRange: "2-12 years",
+        variants: ["500g"],
+        preparation: "Mix with water or milk as per instructions on the packaging.",
+        storage: "Store in cool, dry conditions away from direct heat. Use within 4 weeks of opening.",
+        component: <IMFJunior />,
+
+      },
     ],
   },
 ]
 
-export default function TabbedInterface({children}) {
+export default function TabbedInterface() {
   const [activeTab, setActiveTab] = useState(tabs[0].id)
   const [isDropdownOpen, setIsDropdownOpen] = useState(false)
   const boxRef = useRef(null)
@@ -83,26 +204,16 @@ export default function TabbedInterface({children}) {
         height: activeTabElement.offsetHeight,
         duration: 0.3,
         ease: "sine.inOut",
-        borderColor: gsap.utils.interpolate(["#FF69B4", "#87CEEB"], position),
+        borderColor: gsap.utils.interpolate(["#FF69B4", "#615fff"], position),
         boxShadow:
           "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06), 0 -2px 4px -1px rgba(255, 255, 255, 0.1)",
       })
 
       gsap.to(tabContent, {
-        borderTopColor: gsap.utils.interpolate(["#FF69B4", "#87CEEB"], position),
+        borderTopColor: gsap.utils.interpolate(["#FF69B4", "#615fff"], position),
         duration: 0.3,
         ease: "sine.inOut",
       })
-
-      // if (productsRef) {
-      //   gsap.from(productsRef.current.children, {
-      //     opacity: 0,
-      //     y: 20,
-      //     stagger: 0.1,
-      //     duration: 0.5,
-      //     ease: "power2.out",
-      //   })
-      // }
     }
 
     if (dropdownRef.current) {
@@ -130,12 +241,12 @@ export default function TabbedInterface({children}) {
   }
 
   return (
-    <div className="bg-white rounded-lg shadow-lg overflow-hidden md:pt-4 max-w-7xl mx-auto my-12">
-      <div className="m-auto max-w-4xl relative">
-        <div className="hidden sm:block">
+    <div className="bg-white rounded-lg shadow-lg overflow-hidden max-w-7xl mx-auto my-12">
+      <div className="relative p-2 bg-blue-200 rounded-t-xl shadow-lg overflow-hidden">
+        <div className="hidden sm:block m-auto max-w-4xl">
           <div
             ref={boxRef}
-            className="border-2 z-10 absolute top-0 transition-all duration-300 rounded-xl"
+            className="border-2 z-50 absolute top-0 transition-all duration-300 rounded-xl"
             style={{
               left: 0,
               width: "25%",
@@ -148,8 +259,8 @@ export default function TabbedInterface({children}) {
               <button
                 key={tab.id}
                 id={tab.id}
-                className={`max-w-max z-30 flex-1 text-center py-3 px-4 sm:py-4 sm:px-6 focus:outline-none transition-colors duration-300 ${
-                  activeTab === tab.id ? "text-pink-500 font-medium" : "text-gray-600 hover:text-pink-400" 
+                className={`max-w-max z-30 flex-1 text-center py-3 px-4 sm:py-4 sm:px-4 focus:outline-none opacity-90 transition-colors duration-300 bg-gradient-to-t from-zinc-50 to-zinc-100 rounded-xl mx-1 ${
+                  activeTab === tab.id ? "text-pink-500 font-medium" : "text-gray-600 hover:text-pink-400"
                 }`}
                 onClick={() => handleTabChange(tab.id)}
               >
@@ -178,7 +289,7 @@ export default function TabbedInterface({children}) {
                 key={tab.id}
                 className={`w-full text-left py-2 px-4 transition-colors duration-300 ${
                   activeTab === tab.id
-                    ? "bg-gradient-to-r from-pink-400 to-blue-300 text-white"
+                    ? "bg-gradient-to-r from-pink-400 to-indigo-300 text-white"
                     : "text-gray-600 hover:bg-gray-100"
                 }`}
                 onClick={() => handleTabChange(tab.id)}
@@ -189,12 +300,9 @@ export default function TabbedInterface({children}) {
           </div>
         </div>
       </div>
-      <div id="tab-content" className="mt-4 border-t-2 p-4 sm:p-8">
+      <div id="tab-content" className="border-t-2 p-4 sm:p-8">
         {tabs.map((tab) => (
-          <div
-            key={tab.id}
-            className={`${activeTab === tab.id ? "" : "hidden"}`}
-          >
+          <div key={tab.id} className={`${activeTab === tab.id ? "" : "hidden"}`}>
             <div ref={productsRef} className="grid grid-cols-1 gap-8">
               {tab.content.map((product, index) => (
                 <ProductCard key={index} product={product} imageOnLeft={index % 2 === 0} />

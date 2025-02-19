@@ -97,7 +97,7 @@ Join us as we continue to lead advancements in life sciences, dedicated to creat
             </p>
               <Link href="/products">
             <Button className="bg-[#f875aa] hover:bg-[#e6648e] text-white text-lg px-8 py-3">
-              Shop Our Products
+              View Our Products
             </Button>
               </Link>
           </section>

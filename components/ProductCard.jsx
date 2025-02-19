@@ -17,6 +17,10 @@ import {
 export default function ProductCard({ product, imageOnLeft }) {
   const [isOpen, setIsOpen] = useState(false)
 
+  if (!product) {
+    return null // Return null if product is undefined
+  }
+
   return (
     <div className="relative overflow-hidden rounded-lg shadow-lg">
       <div
@@ -27,17 +31,61 @@ export default function ProductCard({ product, imageOnLeft }) {
       <div className="relative z-20 flex flex-col md:flex-row items-center p-6 h-full">
         <div className={`flex-1 text-white text-center ${imageOnLeft ? "md:order-last " : ""} p-8 md:p-12 `}>
           <h2 className="text-2xl font-bold mb-2">{product.name}</h2>
-          <p className="mb-4">{product.label}</p>
+          <p className="mb-4">{product.shortDescription}</p>
           <div className="md:hidden">
-            <Drawer open={isOpen} onOpenChange={setIsOpen}>
+            <Drawer open={isOpen} onOpenChange={setIsOpen} className="h-3/4 overflow-hidden">
               <DrawerTrigger asChild>
-                <Button >Learn More</Button>
+                <Button>Learn More</Button>
               </DrawerTrigger>
               <DrawerContent>
-                <DrawerHeader>
-                  <DrawerTitle>{product.name}</DrawerTitle>
-                  <DrawerDescription>{product.label}</DrawerDescription>
+                <DrawerHeader >
+                  <DrawerTitle className="text-center">{product.name}</DrawerTitle>
+                  <DrawerDescription className="text-center">{product.shortDescription}</DrawerDescription>
                 </DrawerHeader>
+                {product.component ? (
+                  product.component
+                ) : (
+                  <div className="container">
+                <div className="p-4 overflow-y-auto">
+                  {product.fullDescription && (
+                    <>
+                      <h3 className="font-semibold mt-4 mb-2">Full Description:</h3>
+                      <p className="text-sm mb-4">{product.fullDescription}</p>
+                    </>
+                  )}
+                  {product.ageRange && (
+                    <>
+                      <h3 className="font-semibold mt-4 mb-2">Age Range:</h3>
+                      <p className="text-sm mb-4">{product.ageRange}</p>
+                    </>
+                  )}
+                  {product.variants && product.variants.length > 0 && (
+                    <>
+                      <h3 className="font-semibold mt-4 mb-2">Variants:</h3>
+                      <ul className="list-disc list-inside mb-4">
+                        {product.variants.map((variant, index) => (
+                          <li key={index} className="text-sm">
+                            {variant}
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                  {product.preparation && (
+                    <>
+                      <h3 className="font-semibold mt-4 mb-2">Preparation:</h3>
+                      <p className="text-sm mb-4">{product.preparation}</p>
+                    </>
+                  )}
+                  {product.storage && (
+                    <>
+                      <h3 className="font-semibold mt-4 mb-2">Storage:</h3>
+                      <p className="text-sm mb-4">{product.storage}</p>
+                    </>
+                  )}
+                </div>
+                </div>)
+                }
                 <DrawerFooter>
                   <DrawerClose asChild>
                     <Button variant="outline">Close</Button>
@@ -45,6 +93,9 @@ export default function ProductCard({ product, imageOnLeft }) {
                 </DrawerFooter>
               </DrawerContent>
             </Drawer>
+          </div>
+          <div className="hidden md:block">
+            <Button onClick={() => setIsOpen(true)}>Learn More</Button>
           </div>
         </div>
         <div className={`flex-1 ${imageOnLeft ? "md:order-first" : ""}`}>
