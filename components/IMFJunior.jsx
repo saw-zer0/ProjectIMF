@@ -6,7 +6,16 @@ const IMFJunior = () => {
       <div className="md:flex container">
         <div className="md:w-1/3">
           <Image
-            src="/IMF_Choco.png"
+            src="/IMF_choco.png"
+            alt="IMF Chocolate Junior"
+            width={200}
+            height={200}
+            className="w-auto h-96 object-contain"
+          />
+          <br/>
+          <br/>
+          <Image
+            src="/IMF_vanilla.png"
             alt="IMF Chocolate Junior"
             width={200}
             height={200}

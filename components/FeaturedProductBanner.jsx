@@ -11,7 +11,7 @@ export function FeaturedProductBanner({ title, product }) {
       <div className="space-y-4">
         <h2 className="text-4xl font-bold">{title}</h2>
         <p className="text-2xl">{product}</p>
-        <Button variant="secondary">Shop Now</Button>
+        <Button variant="secondary">Learn More</Button>
       </div>
       <div className="flex items-center justify-center w-1/2 h-full">
         <Headphones size={200} />
