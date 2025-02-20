@@ -185,7 +185,7 @@ const tabs = [
       {
         name: "IMF MCT Oil 100ml",
         shortDescription: "MCT oil 100ml by IMF",
-        image: "/IMF_vanilla.png",
+        image: "/Products/MCT_oil.png",
         fullDescription: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
         ageRange: "2-12 years",
         variants: ["100ml"],
