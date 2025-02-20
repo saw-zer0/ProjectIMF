@@ -9,7 +9,7 @@ import IMFJunior from "./IMFJunior"
 const tabs = [
   {
     id: "tab1",
-    label: "Infant",
+    label: "Infant Milk",
     content: [
       {
         name: "IMF PREMIUM 1",
@@ -71,7 +71,7 @@ const tabs = [
   },
   {
     id: "tab3",
-    label: "Low Birth Weight",
+    label: "Low Birth Weight Formula",
     content: [
       {
         name: "IMF PREMIUM LBW",
@@ -89,7 +89,7 @@ const tabs = [
   },
   {
     id: "tab4",
-    label: "Lactose Free",
+    label: "Lactose Free Formula",
     content: [
       {
         name: "IMF PREMIUM LF",
@@ -107,53 +107,7 @@ const tabs = [
   },
   {
     id: "tab5",
-    label: "Wellness",
-    content: [
-      {
-        name: "IMF MOM",
-        shortDescription: "Nutritional supplement for mothers.",
-        image: "/IMF_mom.png",
-        fullDescription: "Nutritional supplement for mothers.",
-        ageRange: "Adults",
-        variants: ["30 sachets"],
-        preparation: "Mix one sachet with 200ml of water or milk.",
-        storage: "Store in cool, dry conditions away from direct heat.",
-      },
-    ],
-  },
-  {
-    id: "tab6",
-    label: "Special Medicinal Use",
-    content: [
-      {
-        name: "IMF Lacto D",
-        shortDescription: "Special formula for medicinal use - Chocolate Flavour",
-        image: "/IMF_choco.png",
-        fullDescription: "Special formula for medicinal use - Chocolate Flavour",
-        ageRange: "0-12 months",
-        variants: ["400g"],
-        preparation:
-          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
-        storage:
-          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
-      },
-      {
-        name: "IMF Lacto GG",
-        shortDescription: "Special formula for medicinal use - Vanilla Flavour",
-        image: "/IMF_vanilla.png",
-        fullDescription: "Special formula for medicinal use - Vanilla Flavour",
-        ageRange: "0-12 months",
-        variants: ["400g"],
-        preparation:
-          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
-        storage:
-          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
-      },
-    ],
-  },
-  {
-    id: "tab7",
-    label: "Baby Food",
+    label: "Child Health",
     content: [
       {
         name: "IMF JUNIOR",
@@ -177,6 +131,113 @@ const tabs = [
         storage: "Store in cool, dry conditions away from direct heat. Use within 4 weeks of opening.",
         component: <IMFJunior />,
 
+      },
+    ],
+  },
+  {
+    id: "tab6",
+    label: "Maternal Nutrition",
+    content: [
+      {
+        name: "IMF MOM",
+        shortDescription: "Nutritional supplement for mothers.",
+        image: "/IMF_mom.png",
+        fullDescription: "Nutritional supplement for mothers.",
+        ageRange: "Adults",
+        variants: ["30 sachets"],
+        preparation: "Mix one sachet with 200ml of water or milk.",
+        storage: "Store in cool, dry conditions away from direct heat.",
+      },
+    ],
+  },
+  {
+    id: "tab7",
+    label: "Adult Nutrition",
+    content: [
+      {
+        name: "IMF SANMAX Vanilla",
+        shortDescription: "Special formula for medicinal use - Vanilla Flavour",
+        image: "/Products/SanMax.png?height=300",
+        fullDescription: "Special formula for medicinal use - Vanilla Flavour",
+        ageRange: "0-12 months",
+        variants: ["400g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
+    ],
+  },
+  {
+    id: "tab8",
+    label: "Wellness",
+    content: [
+      {
+        name: "Cocosure 200ml",
+        shortDescription: "Wellness oil - Coconut Flavour",
+        image: "/Products/DSC01506.png",
+        fullDescription: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        ageRange: "2-12 years",
+        variants: ["200ml"],
+        preparation: "Mix with water or milk as per instructions on the packaging.",
+        storage: "Store in cool, dry conditions away from direct heat. Use within 4 weeks of opening.",
+      },
+      {
+        name: "IMF MCT Oil 100ml",
+        shortDescription: "MCT oil 100ml by IMF",
+        image: "/IMF_vanilla.png",
+        fullDescription: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        ageRange: "2-12 years",
+        variants: ["100ml"],
+        preparation: "Mix with water or milk as per instructions on the packaging.",
+        storage: "Store in cool, dry conditions away from direct heat. Use within 4 weeks of opening.",
+      },
+    ],
+  },
+  {
+    id: "tab9",
+    label: "Special Medicinal Food",
+    content: [
+      {
+        name: "IMF Lacto D",
+        shortDescription: "Special formula for medicinal use - Chocolate Flavour",
+        image: "/Products/DSC01516.png",
+        fullDescription: "Special formula for medicinal use - Chocolate Flavour",
+        ageRange: "0-12 months",
+        variants: ["400g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
+      {
+        name: "IMF Lacto GG",
+        shortDescription: "Special formula for medicinal use - Vanilla Flavour",
+        image: "/Products/DSC01497.png",
+        fullDescription: "Special formula for medicinal use - Vanilla Flavour",
+        ageRange: "0-12 months",
+        variants: ["400g"],
+        preparation:
+          "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
+        storage:
+          "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+      },
+    ],
+  },
+  {
+    id: "tab10",
+    label: "Baby Food Cereals",
+    content: [
+      {
+        name: "IMF Cereals",
+        shortDescription: "Nutritional supplement for children aged 2 to 12 years - Chocolate Flavour",
+        image: "/IMF_choco.png",
+        fullDescription: "Nutritional supplement for children aged 2 to 12 years - Chocolate Flavour",
+        ageRange: "2-12 years",
+        variants: ["500g"],
+        preparation: "Mix with water or milk as per instructions on the packaging.",
+        storage: "Store in cool, dry conditions away from direct heat. Use within 4 weeks of opening.",
+        component: <IMFJunior />,
       },
     ],
   },
@@ -259,7 +320,7 @@ export default function TabbedInterface() {
               <button
                 key={tab.id}
                 id={tab.id}
-                className={`max-w-max z-30 flex-1 text-center py-3 px-4 sm:py-4 sm:px-4 focus:outline-none opacity-90 transition-colors duration-300 bg-gradient-to-t from-zinc-50 to-zinc-100 rounded-xl mx-1 ${
+                className={`max-w-max z-30 flex-2 text-center py-3 px-4 sm:py-4 sm:px-4 focus:outline-none opacity-90 transition-colors duration-300 bg-gradient-to-t from-zinc-50 to-zinc-100 rounded-xl m-1 ${
                   activeTab === tab.id ? "text-pink-500 font-medium" : "text-gray-600 hover:text-pink-400"
                 }`}
                 onClick={() => handleTabChange(tab.id)}
