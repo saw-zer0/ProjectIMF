@@ -303,7 +303,7 @@ export default function TabbedInterface() {
 
   return (
     <div className="bg-white rounded-lg shadow-lg overflow-hidden max-w-7xl mx-auto my-12">
-      <div className="relative p-2 bg-blue-200 rounded-t-xl shadow-lg overflow-hidden">
+      <div className="relative p-2 bg-blue-200 rounded-t-xl shadow-lg sm:overflow-hidden">
         <div className="hidden sm:block m-auto max-w-4xl">
           <div
             ref={boxRef}
