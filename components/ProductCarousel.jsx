@@ -60,7 +60,13 @@ const products = [
     name: "IMF Junior Vanilla",
     image: "/IMF_vanilla.png",
     color: "#eaa919"
-  }
+  },
+  {
+    id: 10,
+    name: "IMF MCT Oil 100ml",
+    image: "/Products/MCT_oil.png",
+    color: "#652672"
+  },
 ]
 
 export default function ProductCarousel({className}) {
@@ -82,7 +88,7 @@ export default function ProductCarousel({className}) {
         // Calculate x position with equal spacing
         if (position < -4) {
           position += products.length
-        }else if (position > 4) {
+        }else if (position > 5) {
           position -= products.length
         }
         const x = position * spacing
@@ -91,7 +97,7 @@ export default function ProductCarousel({className}) {
         const z = Math.abs(position) * -200
         
         // Calculate rotation for arc effect
-        const rotation = position * 10
+        const rotation = position * 11
         
         gsap.to(item, {
           x: x,

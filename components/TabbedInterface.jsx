@@ -5,6 +5,8 @@ import { gsap } from "gsap"
 import ProductCard from "./ProductCard"
 import { ChevronDown } from "lucide-react"
 import IMFJunior from "./IMFJunior"
+import products from "@/app/tabbed-page/products"
+import ProductDetailsComponent from "./ProductDetailsComponent"
 
 const tabs = [
   {
@@ -23,6 +25,7 @@ const tabs = [
           "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
         storage:
           "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+        component: <ProductDetailsComponent {...products["imf-premium-1"]} />,
       },
       {
         name: "IMF PREMIUM 1",
@@ -36,6 +39,7 @@ const tabs = [
           "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
         storage:
           "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+        component: <ProductDetailsComponent {...products["imf-premium-1"]} />,
       },
     ],
   },
@@ -54,6 +58,8 @@ const tabs = [
           "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
         storage:
           "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+        component: <ProductDetailsComponent {...products["imf-premium-2"]} />,
+
       },
       {
         name: "IMF PREMIUM 3",
@@ -66,6 +72,8 @@ const tabs = [
           "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
         storage:
           "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+        component: <ProductDetailsComponent {...products["imf-premium-3"]} />,
+
       },
     ],
   },
@@ -84,6 +92,8 @@ const tabs = [
           "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
         storage:
           "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+        component: <ProductDetailsComponent {...products["imf-premium-lbw"]} />,
+
       },
     ],
   },
@@ -102,6 +112,8 @@ const tabs = [
           "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
         storage:
           "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+        component: <ProductDetailsComponent {...products["imf-premium-lf"]} />,
+
       },
     ],
   },
