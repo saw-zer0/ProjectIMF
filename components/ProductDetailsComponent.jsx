@@ -15,7 +15,7 @@ const ProductSection = ({
   return (
     <div className="container mx-auto px-4 py-8 h-[48rem] max-h-[80vh] overflow-y-scroll">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div className="relative h-[400px] rounded-lg overflow-hidden sticky top-8 md:top-16 md:h-[500px]">
+        <div className="relative h-[400px] rounded-lg overflow-hidden md:sticky top-8 md:top-16 md:h-[500px]">
           <Image src={imageUrl} alt={name} fill className="object-contain" priority />
         </div>
 
