@@ -207,6 +207,147 @@ const products = {
       preparation: [],
       storage: "",
       imageUrl: "/images/imf-junior.jpg"
+    },
+    "imf-mom": {
+      name: "IMF MOM VANILLA FLAVOUR (MATERNAL NUTRITION SUPPLEMENT)",
+      description: "IMF Mom is a complete nutrition for pregnancy and breastfeeding mothers, with 38 essential nutrients which provides an overall health and wellness during pregnancy and lactation period of motherhood. IMF Mom is filled with nutritional ingredients combined with triple protein formula, dietary fiber, Omega 3 fatty acids and Antioxidants to provide a complete nourishment during pregnancy and lactation. With no added sugar formula IMF Mom helps in managing the blood sugar level of the pregnant women and minimizes the risk of Gestational Diabetes during pregnancy.",
+      productInfo: [
+        "Sucrose-free: No added sugars, ideal for maintaining stable blood sugar levels",
+        "DHA: Supports healthy brain, eye, and nervous system development for the baby",
+        "Protein (Whey + Casein): A combination of fast-digesting and slow-release proteins that support muscle health, energy, and tissue repair",
+        "Hemoglobin-boosting Nutrients: Essential for maintaining healthy iron levels and preventing anemia",
+        "Dietary Fiber: Aids in digestion, promotes healthy bowel movements, and reduces pregnancy-related digestive discomfort",
+        "100% Vegetarian Source: All ingredients are derived from plant-based sources"
+      ],
+      additionalInfo: [
+        "Biotin helps in lowering blood glucose",
+        "DHA supports the brain development and lowers the risk of heart problems",
+        "Calcium improves bone density",
+        "Folic acid helps in improving neural and cognitive development of the fetus"
+      ],
+      variants: [
+        "IMF MOM VANILLA – 400 g"
+      ],
+      preparation: [],
+      storage: "",
+      imageUrl: "/IMF_mom.png"
+    },
+    "imf-sanmax": {
+      name: "IMF SANMAX VANILLA FLAVOUR (HIGH PROTEIN NUTRITION SUPPLEMENT)",
+      description: "IMF SANMAX is a sucrose-free, high-protein nutrition supplement that is carefully formulated to meet your dietary needs while promoting overall health and fitness. Each serving provides 28 grams of protein per 100 grams, making it an excellent choice for supporting muscle growth, repair, and recovery, particularly for those with high protein needs, such as athletes, bodybuilders, or active individuals. This premium supplement is vegetarian-sourced, ensuring that all ingredients are plant-based, making it suitable for vegetarians and those following a plant-based lifestyle.",
+      productInfo: [
+        "28 grams of protein per 100 grams: Helps with muscle growth, recovery, and maintaining a high-protein diet",
+        "Sucrose-free: No added sugars, making it a great option for those avoiding sugars or following a low-sugar diet",
+        "Dietary Fiber: Supports healthy digestion, regulates blood sugar, and promotes heart health",
+        "31 Essential Nutrients: Includes a complete range of vitamins, minerals, and micronutrients to support overall health and wellness",
+        "Probiotics: Improves gut health, aids digestion, and boosts immune function",
+        "Vegetarian Source: Plant-based protein and nutrients, ideal for vegetarians and those on plant-based diets",
+        "Dissolves Quickly: Easy to mix and consume, providing quick and convenient nutrition"
+      ],
+      additionalInfo: [
+        "Enriched with 31 essential nutrients",
+        "Supports immune function, energy production, and bone health",
+        "Contains dietary fiber for healthy digestion",
+        "Contains probiotics for balanced gut microbiome"
+      ],
+      variants: [
+        "IMF SANMAX VANILLA – 400 g"
+      ],
+      preparation: [],
+      storage: "",
+      imageUrl: "/Products/SanMax.png"
+    },
+    "cocosure": {
+      name: "COCOSURE (EXTRA VIRGIN COCONUT OIL)",
+      description: "Cocosure is a 100% natural, cold-pressed extra virgin coconut oil extracted from fresh coconuts. Rich in essential fatty acids, antioxidants, and vitamins, it offers extensive benefits for skin, hair, and health. Its gentle formulation makes it ideal for babies, individuals with sensitive skin, and general use. Cocosure is 100% unadulterated, Cold Pressed, Unrefined, Unbleachable and Hexan Free.",
+      productInfo: [
+        "100% natural, cold-pressed extra virgin coconut oil",
+        "Rich in essential fatty acids, antioxidants, and vitamins",
+        "Gentle formulation ideal for babies and sensitive skin",
+        "100% unadulterated, Cold Pressed, Unrefined, Unbleachable and Hexan Free"
+      ],
+      additionalInfo: [
+        "Pediatric Uses: Gentle massage oil for newborns and infants, helps soothe diaper rash, can be used for cradle cap relief",
+        "Dermatological Uses: Treatment for dry skin, eczema, psoriasis, and minor skin irritations",
+        "Medical Uses: Topical application for wound healing, minor burns, and cuts",
+        "Spa and Wellness: Excellent for therapeutic massages and aromatherapy",
+        "Fitness and Nutrition: Energy-boosting properties and a healthy cooking alternative"
+      ],
+      variants: [],
+      preparation: [],
+      storage: "",
+      imageUrl: "/Products/DSC01506.png"
+    },
+    "imf-mct-oil": {
+      name: "IMF MCT OIL (MEDIUM CHAIN TRIGLYCERIDE OIL)",
+      description: "IMF MCT Oil (Medium-Chain Triglyceride Oil) is a high-quality, 100% vegan, and gluten-free oil specifically formulated with a 70:30 ratio of Caprylic Acid (C8) and Capric Acid (C10). This oil is carefully designed to provide a fast and efficient energy source while supporting various health benefits, especially in sensitive populations like neonates.",
+      productInfo: [
+        "70:30 Ratio of Caprylic Acid and Capric Acid",
+        "No Gluten: Free from gluten, safe for individuals with gluten sensitivities or celiac disease",
+        "No Palm Oil: More sustainable and eco-friendly choice",
+        "No Steroids: Free from harmful steroids, safe for sensitive individuals",
+        "100% Vegan: No animal-derived ingredients"
+      ],
+      additionalInfo: [
+        "Uses in Neonates: Helpful for preterm infants, infants with fat malabsorption disorders, and support for growth and development",
+        "Easy Digestion: Absorbed directly into the bloodstream, bypassing the need for bile salts",
+        "Energy Boost: Rapid conversion of MCTs into ketones provides quick and steady energy",
+        "Supports Brain Development: MCTs play a vital role in supporting brain and nervous system development"
+      ],
+      variants: [],
+      preparation: [
+        "IMF MCT Oil is typically administered as a supplement in a neonate's feeding regimen, as recommended by a pediatrician or healthcare provider",
+        "It can be added to breast milk, formula, or specialized nutritional solutions for babies in need of additional fat and energy sources"
+      ],
+      storage: "",
+      imageUrl: "/Products/MCT_oil.png"
+    },
+    "lacto-gg": {
+      name: "LACTO GG (LACTOBACILLUS RHAMNOSUS GG ATCC 53103 - 6 BILLION CFU)",
+      description: "Lacto GG (Lactobacillus rhamnosus GG ATCC 53203) is a highly effective probiotic product containing 6 billion CFU (colony-forming units) of the Lactobacillus rhamnosus GG strain per dose. Known as one of the most researched probiotics in the world, Lacto GG is widely recognized for its ability to support gastrointestinal health, strengthen the immune system, and promote overall well-being. It is recommended by leading pediatric authorities, including the Nelson Textbook of Pediatrics, Indian Academy of Pediatrics (IAP), and World Gastroenterology Organisation (WGO).",
+      productInfo: [
+        "Lactobacillus rhamnosus GG (ATCC 53203): One of the most studied and proven probiotics",
+        "6 Billion CFU: Potent dose of probiotics to support gut health",
+        "Vanilla Flavor: Pleasant taste, making it easy and palatable for both children and adults",
+        "Clinically Proven: Trusted by healthcare professionals worldwide"
+      ],
+      additionalInfo: [
+        "Developing a Strong Immune System: Helps balance gut microbiota and strengthen natural defenses",
+        "Reducing Infantile Colic: Helps alleviate infant colic, reducing excessive crying and discomfort",
+        "Controlling Diarrhea: Effective in managing diarrhea caused by infections, antibiotic use, or gastroenteritis",
+        "Recommended by: Nelson Textbook of Pediatrics, Indian Academy of Pediatrics (IAP), World Gastroenterology Organization (WGO)"
+      ],
+      variants: [],
+      preparation: [
+        "Dosage: 1 sachet daily for 5 to 7 days, or as directed by a healthcare provider",
+        "Administration: Mix the contents of one sachet with water or your baby's milk/formula"
+      ],
+      storage: "",
+      imageUrl: "/Products/DSC01497.png"
+    },
+    "lacto-d": {
+      name: "LACTO D (VITAMIN D3 COLECALCIFEROL TWISTED CAPSULES)",
+      description: "Lacto D (Vitamin D3 - Cholecalciferol Twisted Capsules 400 IU) is a carefully formulated supplement designed for children under 12 months to support healthy bone development, enhance immune function, and correct Vitamin D3 deficiency. Each twisted capsule contains 400 IU of Vitamin D3 (Cholecalciferol), which plays a crucial role in ensuring proper calcium absorption and bone health during early childhood.",
+      productInfo: [
+        "400 IU Vitamin D3: Essential for bone health and immune support",
+        "Twisted Capsules: Innovative design for easy administration and reduced contamination",
+        "Accurate Dosing: Precise dose of Vitamin D3, reducing the risk of under or over-supplementation",
+        "No Contamination: Minimizes exposure to air and moisture",
+        "Ease of Use: Easy to administer without measuring or guessing dosages"
+      ],
+      additionalInfo: [
+        "Supporting Bone Health: Essential for absorption of calcium and phosphate",
+        "Enhancing Immunity: Helps regulate the immune system and protect against infections",
+        "Correcting Vitamin D3 Deficiency: Helps prevent weakened bones (rickets) and other health concerns",
+        "Promoting Healthy Growth: Critical for overall healthy growth in the first year of life"
+      ],
+      variants: [],
+      preparation: [
+        "Recommended Dose: 1 capsule per day",
+        "Administration: Can be given directly to the child, or the contents can be mixed with food or liquid as per healthcare provider guidance"
+      ],
+      storage: "",
+      imageUrl: "/Products/DSC01516.png"
     }
   };
   

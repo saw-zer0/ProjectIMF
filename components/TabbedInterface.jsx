@@ -159,6 +159,7 @@ const tabs = [
         variants: ["30 sachets"],
         preparation: "Mix one sachet with 200ml of water or milk.",
         storage: "Store in cool, dry conditions away from direct heat.",
+        component: <ProductDetailsComponent {...products["imf-mom"]} />,
       },
     ],
   },
@@ -177,6 +178,8 @@ const tabs = [
           "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
         storage:
           "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
+        component: <ProductDetailsComponent {...products["imf-sanmax"]} />,
+
       },
     ],
   },
@@ -193,6 +196,8 @@ const tabs = [
         variants: ["200ml"],
         preparation: "Mix with water or milk as per instructions on the packaging.",
         storage: "Store in cool, dry conditions away from direct heat. Use within 4 weeks of opening.",
+        component: <ProductDetailsComponent {...products["cocosure"]} />,
+        
       },
       {
         name: "IMF MCT Oil 100ml",
@@ -203,6 +208,8 @@ const tabs = [
         variants: ["100ml"],
         preparation: "Mix with water or milk as per instructions on the packaging.",
         storage: "Store in cool, dry conditions away from direct heat. Use within 4 weeks of opening.",
+        component: <ProductDetailsComponent {...products["imf-mct-oil"]} />,
+        
       },
     ],
   },
@@ -221,7 +228,9 @@ const tabs = [
           "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
         storage:
           "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
-      },
+        component: <ProductDetailsComponent {...products["lacto-d"]} />,
+
+        },
       {
         name: "IMF Lacto GG",
         shortDescription: "Special formula for medicinal use - Vanilla Flavour",
@@ -233,7 +242,9 @@ const tabs = [
           "Wash hands and sterilize utensils. Heat drinking water, cool to lukewarm. Add required amount of powder to water as per feeding table. Mix until dissolved. Test temperature before feeding.",
         storage:
           "Store in cool, dry conditions away from direct heat. Use within 3 weeks of opening. Reclose can after each use.",
-      },
+          component: <ProductDetailsComponent {...products["lacto-gg"]} />,
+        
+        },
     ],
   },
   {

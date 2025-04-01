@@ -75,7 +75,7 @@ const ProductSection = ({
                   ))}
                 </ul>
               ) : (
-                <p>No nutritional information available.</p>
+                <p>Nutritional information to be available soon.</p>
               )}
             </CardContent>
           </Card>
