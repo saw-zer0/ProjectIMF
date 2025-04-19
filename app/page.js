@@ -19,12 +19,14 @@ import Footer from '@/components/Footer'
 import HeroCarousel from '@/components/HeroCarousel'
 import CertificationSlider from '@/components/HorizontalSlider'
 import FloatingImage from '@/components/FloatingImage'
+import { WelcomeModal } from '@/components/WelcomeModal'
 
 
 
 export default function Home() {
   return (
     <>
+    <WelcomeModal/>
     <div className="min-h-screen bg-baby-pink overflow-hidden">
 
 

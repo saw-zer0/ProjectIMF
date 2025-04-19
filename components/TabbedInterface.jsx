@@ -247,23 +247,23 @@ const tabs = [
         },
     ],
   },
-  {
-    id: "tab10",
-    label: "Baby Food Cereals",
-    content: [
-      {
-        name: "IMF Cereals",
-        shortDescription: "Nutritional supplement for children aged 2 to 12 years - Chocolate Flavour",
-        image: "/IMF_choco.png",
-        fullDescription: "Nutritional supplement for children aged 2 to 12 years - Chocolate Flavour",
-        ageRange: "2-12 years",
-        variants: ["500g"],
-        preparation: "Mix with water or milk as per instructions on the packaging.",
-        storage: "Store in cool, dry conditions away from direct heat. Use within 4 weeks of opening.",
-        component: <IMFJunior />,
-      },
-    ],
-  },
+  // {
+  //   id: "tab10",
+  //   label: "Baby Food Cereals",
+  //   content: [
+  //     {
+  //       name: "IMF Cereals",
+  //       shortDescription: "Nutritional supplement for children aged 2 to 12 years - Chocolate Flavour",
+  //       image: "/IMF_choco.png",
+  //       fullDescription: "Nutritional supplement for children aged 2 to 12 years - Chocolate Flavour",
+  //       ageRange: "2-12 years",
+  //       variants: ["500g"],
+  //       preparation: "Mix with water or milk as per instructions on the packaging.",
+  //       storage: "Store in cool, dry conditions away from direct heat. Use within 4 weeks of opening.",
+  //       component: <IMFJunior />,
+  //     },
+  //   ],
+  // },
 ]
 
 export default function TabbedInterface() {

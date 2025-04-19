@@ -67,6 +67,12 @@ const products = [
     image: "/Products/MCT_oil.png",
     color: "#652672"
   },
+  {
+    id: 11,
+    name: "IMF SANMAX Vanilla",
+    image: "/Products/SanMax.png",
+    color: "#1c0d83"
+  },
 ]
 
 export default function ProductCarousel({className}) {
@@ -86,7 +92,7 @@ export default function ProductCarousel({className}) {
         let position = index - activeIndex
         
         // Calculate x position with equal spacing
-        if (position < -4) {
+        if (position < -5) {
           position += products.length
         }else if (position > 5) {
           position -= products.length
